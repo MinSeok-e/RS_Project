@@ -119,3 +119,6 @@
 !/submission/configs/v19.json
 !/submission/configs/v20_fit.json
 !/submission/configs/v20.json
+!/submission/rs_project/rare_gate.py
+!/submission/tests/test_rare_gate.py
+!/submission/configs/v21.json

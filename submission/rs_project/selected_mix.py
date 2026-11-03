@@ -15,6 +15,11 @@ from .io_utils import dump
 
 def combine(config,seen,active):
     eligible=~seen&active[None,:];result=None;total=0.
+    if config["method"] == "rare_gate":
+        if len(config["inputs"]) != 2: raise ValueError("Gate requires base and expert")
+        from .rare_gate import promote
+        values=[combine(dict(method="raw",inputs=[dict(entry,weight=1.)]),seen,active) for entry in config["inputs"]]
+        return promote(values[0],values[1],seen,seen.sum(0),**config["gate"])
     for entry in config['inputs']:
         path=Path(entry['path'])
         if sha256(path)!=entry['sha256']:raise ValueError('Selected prediction changed')
