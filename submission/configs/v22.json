@@ -1,0 +1,33 @@
+{
+  "keyword": "Hybrid_LambdaEpoch20_50pct",
+  "method": "rrf",
+  "quota_utc_date": "2026-11-03",
+  "fit_interactions": 80621,
+  "data_hashes": {
+    "train.csv": "547030222b06c2e7a8710515e72dfd8c635ba3d6fbfc13e571a2dc45a0afe4c2",
+    "test.csv": "824336a9937e0ed385f9a5a74b11c7a67f2437fb261ddca07fdc05059928e570",
+    "sample_submission.csv": "1049b343370fdc9947c2e28a46354454ee1c010ae3ea5ae682c60c6ed0286f79"
+  },
+  "inputs": [
+    {
+      "path": "/mnt/nodes/a-rtx3090-04/semester/1/RS/project/results/submission_ensemble_82288/graph/c76e0f1db25227911f6f.npy",
+      "sha256": "9272a4e5a84cae9b1ca3d07c3afab56aa929773e105a0d1d34861e7faa6d3a18",
+      "weight": 0.5
+    },
+    {
+      "path": "/mnt/nodes/a-rtx3090-04/semester/1/RS/project/results/rare_final_85521/bag_rrf.npy",
+      "sha256": "cdf2531da560aa91243db7cfa81bb1a52fd43ebfd1aad61ff303a575b574c2ab",
+      "weight": 0.5
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/mnt/nodes/a-rtx3090-04/semester/1/RS/project/results/rare_final_85521/complete.json",
+      "sha256": "c86e287e347cbf1f624c55b353c8044034fae7c6582b9bb71ca305d475766f5e"
+    }
+  ],
+  "validation_ndcg20": null,
+  "training_policy": "Final full-history refit; old outer holdout included in fitting. Selected clean validation was before final refit.",
+  "selection": "/mnt/nodes/a-rtx3090-04/semester/1/RS/project/results/search_81703/trial_3_history.json",
+  "selection_validation_ndcg20": 0.2514915913013764
+}
