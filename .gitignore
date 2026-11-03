@@ -116,3 +116,4 @@
 !/submission/tests/test_rare_ranking.py
 !/submission/slurm/rare_ranker_fit.sbatch
 !/submission/scripts/submit_rare_fit.sh
+!/submission/configs/v19.json
