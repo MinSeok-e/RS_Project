@@ -117,3 +117,5 @@
 !/submission/slurm/rare_ranker_fit.sbatch
 !/submission/scripts/submit_rare_fit.sh
 !/submission/configs/v19.json
+!/submission/configs/v20_fit.json
+!/submission/configs/v20.json
