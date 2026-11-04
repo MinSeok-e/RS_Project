@@ -1,0 +1,25 @@
+{
+  "model": "macrid",
+  "keyword": "MacridVAE_K7_d64_ep150",
+  "seed": 2020,
+  "dim": 64,
+  "concepts": 7,
+  "dropout": 0.5,
+  "temperature": 0.1,
+  "prior_std": 0.075,
+  "gumbel": true,
+  "beta": 0.2,
+  "lr": 0.001,
+  "reg": 0.0,
+  "batch": 128,
+  "epochs": 150,
+  "fit_interactions": 80621,
+  "selection_validation_ndcg20": 0.14693317524343133,
+  "selection_policy": "Best seed2020 chronological validation setting and its best epoch; single-model full-data refit, no new tuning on full data.",
+  "training_policy": "All train.csv interactions are positive; fixed 150 epochs on all 610 users and all 8237 observed items; soft assignment inference; mask complete observed histories.",
+  "data_hashes": {
+    "train.csv": "547030222b06c2e7a8710515e72dfd8c635ba3d6fbfc13e571a2dc45a0afe4c2",
+    "test.csv": "824336a9937e0ed385f9a5a74b11c7a67f2437fb261ddca07fdc05059928e570",
+    "sample_submission.csv": "1049b343370fdc9947c2e28a46354454ee1c010ae3ea5ae682c60c6ed0286f79"
+  }
+}

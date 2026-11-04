@@ -12,7 +12,7 @@ import sys
 
 COMPETITION = 'skku-esw-4024-recommender-system'
 MODELS = ('ease', 'slim', 'rp3beta', 'sasrec')
-SUPPORTED_MODELS = (*MODELS, 'hybrid_ensemble')
+SUPPORTED_MODELS = (*MODELS, 'hybrid_ensemble', 'macrid')
 
 
 class SubmissionError(Exception):
@@ -61,6 +61,8 @@ def filename(number, model, params):
             keyword = f'SASRec_CE_future{params["horizon"]}_len{params["maxlen"]}_ep{params["epochs"]}'
         else:
             keyword = f'SASRec_d{params["dim"]}_len{params["maxlen"]}_ep{params["epochs"]}'
+    elif model == 'macrid':
+        keyword = f'MacridVAE_K{params["concepts"]}_d{params["dim"]}_ep{params["epochs"]}'
     elif model == 'hybrid_ensemble':
         keyword = params.get('keyword', 'HybridEnsemble_Rerank')
         if not re.fullmatch(r'[A-Za-z0-9_]+', keyword):

@@ -123,3 +123,9 @@
 !/submission/tests/test_rare_gate.py
 !/submission/configs/v21.json
 !/submission/configs/v22.json
+!/submission/rs_project/macrid.py
+!/submission/rs_project/macrid_refit.py
+!/submission/configs/v23.json
+!/submission/tests/test_macrid.py
+!/submission/scripts/submit_macrid.sh
+!/submission/slurm/macrid_refit.sbatch
