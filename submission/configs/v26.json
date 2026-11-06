@@ -1,0 +1,14 @@
+{
+ "version":26,
+ "keyword":"Hybrid_ContextLinear_FieldFM16",
+ "model":"field-separated factorization machine blended with v25",
+ "fit_config":"submission/configs/v25_v26_fit.json",
+ "selected_validation_ndcg20":0.26691824267691727,
+ "selected_validation_fit_rows":64246,
+ "selected_validation_target_rows":16375,
+ "final_fit_rows":80621,
+ "final_holdout_ndcg20":null,
+ "recipe":{"base_version":25,"factor_rank":16,"features":50,"field_separated":true,"epochs":120,"base_to_fieldfm_rrf60":0.1},
+ "executed_output":"results/context_final_20261106T185911_2604594/field_fm",
+ "executed_source_snapshot":"snapshots/context_final_20261106T185911_2604594/submission"
+}

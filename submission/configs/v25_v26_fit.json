@@ -1,0 +1,21 @@
+{
+ "historical_features":"results/round26_linear_features_89158",
+ "teacher_metadata":"results/explore5h_rating_linear_temporal_fit_87957/features/features.json",
+ "context_checkpoint":"results/round26_linear_lowrank_89170/trial_35.pt",
+ "fm_checkpoint":"results/round27_ranker_fm_89232/trial_1.pt",
+ "context_validation":"results/round26_linear_lowrank_89170/full_context_slow_best_predictions.npz",
+ "fm_validation":"results/round27_ranker_fm_89232/field_fm16_best_predictions.npz",
+ "shared_validation":"results/round25_alt_audit_89053/bag_raw_v24_blend.npz",
+ "base_validation":"results/round26_linear_lowrank_89170/full_context_slow_shared4_rrf_best_predictions.npz",
+ "best_validation":"results/round27_ranker_screen_89250/round27_ranker_fm_89232_field_fm16_best_predictions.npz",
+ "meta_full":"results/v24_personal_full/meta_full_features.npz",
+ "meta_training":"results/v24_personal_full/meta_training.npz",
+ "v24_scores":"results/v24_export/scores.npy",
+ "selection":"Two leading distinct recipes after finishing in-progress experiments; no further search",
+ "teacher_epochs":110,
+ "residual_epochs":15,
+ "residual_seeds":[2020,2021,2022,2023],
+ "context_epochs":100,
+ "field_fm_epochs":120,
+ "blend":{"v24_to_residual_rrf":0.1,"shared_to_context_rrf":0.4,"context_to_fm_rrf":0.1}
+}

@@ -142,3 +142,11 @@
 !/submission/scripts/submit_personal_rating.sh
 !/submission/tests/test_personal_rating.py
 !/submission/configs/v24.json
+!/submission/rs_project/shared_residual.py
+!/submission/rs_project/context_models.py
+!/submission/rs_project/context_refit.py
+!/submission/configs/v25_v26_fit.json
+!/submission/configs/v25.json
+!/submission/configs/v26.json
+!/submission/slurm/context_refit.sbatch
+!/submission/scripts/submit_context_refit.sh

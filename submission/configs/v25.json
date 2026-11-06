@@ -1,0 +1,14 @@
+{
+ "version":25,
+ "keyword":"Hybrid_ContextLinear_ResidualBag4",
+ "model":"context-conditioned personal linear ranker with shared nonlinear residual ensemble",
+ "fit_config":"submission/configs/v25_v26_fit.json",
+ "selected_validation_ndcg20":0.2667844703172247,
+ "selected_validation_fit_rows":64246,
+ "selected_validation_target_rows":16375,
+ "final_fit_rows":80621,
+ "final_holdout_ndcg20":null,
+ "recipe":{"shared_residual_seeds":[2020,2021,2022,2023],"shared_residual_epochs":15,"linear_teacher_epochs":110,"context_head_epochs":100,"v24_to_residual_rrf60":0.1,"shared_to_context_rrf60":0.4},
+ "executed_output":"results/context_final_20261106T185911_2604594/context",
+ "executed_source_snapshot":"snapshots/context_final_20261106T185911_2604594/submission"
+}
