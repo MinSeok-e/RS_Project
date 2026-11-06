@@ -129,3 +129,16 @@
 !/submission/tests/test_macrid.py
 !/submission/scripts/submit_macrid.sh
 !/submission/slurm/macrid_refit.sbatch
+!/submission/rs_project/linear_future.py
+!/submission/rs_project/personal_linear_stack.py
+!/submission/rs_project/query_stacking.py
+!/submission/rs_project/adaptive_linear_context.py
+!/submission/rs_project/query_tabular.py
+!/submission/rs_project/future_linear_fit.py
+!/submission/rs_project/rating_targets.py
+!/submission/rs_project/personal_rating_refit.py
+!/submission/configs/v24_fit.json
+!/submission/slurm/personal_rating_refit.sbatch
+!/submission/scripts/submit_personal_rating.sh
+!/submission/tests/test_personal_rating.py
+!/submission/configs/v24.json

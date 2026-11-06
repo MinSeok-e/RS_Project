@@ -1,0 +1,36 @@
+{
+  "version": 24,
+  "keyword": "Hybrid_PersonalLinear_Rating4_Bag4",
+  "execution_config": "v24_fit.json",
+  "data_hashes": {
+    "train.csv": "547030222b06c2e7a8710515e72dfd8c635ba3d6fbfc13e571a2dc45a0afe4c2",
+    "test.csv": "824336a9937e0ed385f9a5a74b11c7a67f2437fb261ddca07fdc05059928e570",
+    "sample_submission.csv": "1049b343370fdc9947c2e28a46354454ee1c010ae3ea5ae682c60c6ed0286f79"
+  },
+  "fit_interactions": 80621,
+  "linear_teacher": {
+    "regularization": 300,
+    "initial_scale": 10.0,
+    "length": 100,
+    "horizon": 100,
+    "horizon_fraction": 0.25,
+    "prefixes_per_user": 8,
+    "sampling": "events",
+    "half_life": 10,
+    "anchor": 0.1,
+    "objective": "independent_ce",
+    "lr": 0.0003,
+    "epochs": 395,
+    "seed": 2020
+  },
+  "blend": {
+    "base_z": 0.5,
+    "original_z": 0.25,
+    "meta_z": 0.25,
+    "rating_rrf": 0.1
+  },
+  "normalization": "Per-user eligible-item zscore for the base/personal blend, then 90 percent RRF plus 10 percent rating-model RRF, averaged over seeds 2020-2023",
+  "refit_policy": "Reuse verified full-data v21 and CF feature cache. Fit new models on all provided training histories, adding the former outer block as a historical query; user-disjoint cross-fit all four meta experts. All hyperparameters and epochs are fixed before final fitting; no test labels.",
+  "selected_validation_ndcg20": 0.26295711674188316,
+  "final_refit_validation_ndcg20": null
+}

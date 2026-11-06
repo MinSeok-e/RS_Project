@@ -1,0 +1,25 @@
+{
+  "keyword": "Hybrid_PersonalLinear_Rating4_Bag4",
+  "selected_validation_ndcg20": 0.26295711674188316,
+  "features": "results/search_81622",
+  "linear_features": "results/explore5h_linear_features_87678/features",
+  "serving_features": "results/submission_features_82287/81622.npz",
+  "serving_features_sha256": "2097a5ad89c332fdaa80b6d5faa57e8c4cf8329ab51be1a22b4f555c12357843",
+  "base_scores": "results/selected_85537/scores.npy",
+  "personal_epochs": {"original": 580, "meta": 40},
+  "user_penalty": 10.0,
+  "personal_lr": 0.03,
+  "seed": 2020,
+  "experts": [
+    {"kind":"mixture16", "objective":"list_ce", "epochs":20, "rare_power":0.0},
+    {"kind":"mixture4", "objective":"lambda20", "epochs":20, "rare_power":0.1},
+    {"kind":"cross2", "objective":"lambda20", "epochs":5, "rare_power":0.0},
+    {"kind":"tabular", "objective":"list_ce", "epochs":25, "rare_power":0.0}
+  ],
+  "hidden":128, "members":8, "embedding":"raw", "context":true,
+  "dropout":0.1, "lr":0.001, "weight_decay":0.0001, "bins":4,
+  "rating_seeds":[2020,2021,2022,2023], "rating_epochs":50,
+  "rating_power":4.0, "user_folds":3,
+  "blend": {"base_z":0.5,"original_z":0.25,"meta_z":0.25,"rating_rrf":0.1},
+  "refit_policy":"Reuse verified full-data v21 and CF feature cache. Fit new models on all provided training histories, adding the former outer block as a historical query; user-disjoint cross-fit all four meta experts. All hyperparameters and epochs are fixed before final fitting; no test labels."
+}
