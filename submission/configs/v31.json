@@ -1,0 +1,13 @@
+{
+ "heads":[
+  {"full":"results/linear_bootstrap_final_20261107T091321_2839260","validation_head":"results/linear29_bag_89653/bootstrap4_best_predictions.npz","validation_checkpoints":["results/linear29_bag_89653/bootstrap2020.pt","results/linear29_bag_89653/bootstrap2021.pt","results/linear29_bag_89653/bootstrap2022.pt","results/linear29_bag_89653/bootstrap2023.pt"]},
+  {"full":"results/linear_independent_retry_20261107","validation_head":"results/linear30_recipes_89713/independent_best_predictions.npz","validation_checkpoints":["results/linear30_recipes_89713/independent2020.pt","results/linear30_recipes_89713/independent2021.pt","results/linear30_recipes_89713/independent2022.pt","results/linear30_recipes_89713/independent2023.pt"]}
+ ],
+ "validation_features":"results/linear29_features_89637/features/outer.npz",
+ "validation_base":"results/round25_alt_audit_89053/bag_raw_v24_blend.npz",
+ "validation_ensemble":"results/linear30_dual_89726/dual_rrf_shared4_best_predictions.npz",
+ "v24_scores":"results/v24_export/scores.npy",
+ "full_residual":"results/context_final_20261106T185911_2604594/residual_mean.npy",
+ "selected_validation_ndcg20":0.2682344214366564,
+ "keyword":"Hybrid_DualObjectiveLinear_RLAE_DEQL_Bag8"
+}

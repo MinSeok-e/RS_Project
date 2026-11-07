@@ -166,3 +166,7 @@
 !/submission/configs/v30_fit.json
 !/submission/scripts/submit_linear_ndcg.sh
 !/submission/slurm/linear_ndcg_refit.sbatch
+!/submission/rs_project/linear_dual_export.py
+!/submission/configs/v31.json
+!/submission/scripts/submit_linear_dual.sh
+!/submission/slurm/linear_dual_export.sbatch
