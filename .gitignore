@@ -174,3 +174,10 @@
 !/submission/configs/v32.json
 !/submission/scripts/submit_history_gate.sh
 !/submission/slurm/history_gate_export.sbatch
+!/submission/rs_project/mapped_linear.py
+!/submission/configs/v33_fit.json
+!/submission/configs/v34_fit.json
+!/submission/configs/v35_fit.json
+!/submission/configs/v36_fit.json
+!/submission/scripts/submit_mapped_linear.sh
+!/submission/slurm/mapped_linear_refit.sbatch

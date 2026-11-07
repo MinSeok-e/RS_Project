@@ -20,6 +20,12 @@ from .ensemble import transform
 from .evaluation import topk,ranking_metrics,write_submission
 from .io_utils import dump
 
+def make_model(n_users,c):
+    if c.get("mapped_kind"):
+        from .mapped_linear import MappedLinear
+        return MappedLinear(n_users,c["mapped_kind"]).cuda()
+    return ContextLinear(n_users,48,14,True).cuda()
+
 def fit_heads(data,flat,full,stats,served,c,out,reference=None):
     out.mkdir()
     q=prepare(flat,full);cm=stats.mean(0);cs=stats.std(0).clip(.001)
@@ -28,7 +34,7 @@ def fit_heads(data,flat,full,stats,served,c,out,reference=None):
     users=torch.as_tensor(flat['users'],device='cuda');scores=[]
     for seed in c['seeds']:
         torch.manual_seed(seed)
-        m=ContextLinear(data.shape[0],48,14,True).cuda()
+        m=make_model(data.shape[0],c)
         opt=torch.optim.Adam(m.parameters(),lr=c['learning_rate'])
         rng=np.random.default_rng(seed)
         counts=np.bincount(rng.integers(0,data.shape[0],data.shape[0]),minlength=data.shape[0])
@@ -40,14 +46,17 @@ def fit_heads(data,flat,full,stats,served,c,out,reference=None):
                 neg=q['mask']&~q['truth'].bool();ln=torch.logsumexp(pred.masked_fill(~neg,-1e4),dim=1)
                 per=(torch.nn.functional.softplus(ln[:,None]-pred)*q['truth']).sum(1)/mass.clamp_min(1e-8)
             else:per=-(torch.log_softmax(pred,dim=1)*q['truth']).sum(1)/mass.clamp_min(1e-8)
+            if c.get('mapped_kind')=='smoothing':per=.95*per+.05*(-torch.log_softmax(pred,dim=1)*q['mask']).sum(1)/q['mask'].sum(1)
             loss=(per*qw*(mass>0)).sum()/(qw*(mass>0)).sum()+m.penalty(c)
             assert torch.isfinite(loss)
             opt.zero_grad(set_to_none=True);loss.backward();opt.step()
+        m.eval()
         score=linear_prediction(m,q,co,data.shape,full)
         ck=out/f'bootstrap{seed}.pt'
-        torch.save(dict(state_dict=m.cpu().state_dict(),mean=q['mean'],std=q['std'],context_mean=cm,context_std=cs,seed=seed,bootstrap_counts=counts,epochs=c['epochs']),ck)
-        replay=ContextLinear(data.shape[0],48,14,True).cuda()
+        torch.save(dict(state_dict=m.cpu().state_dict(),mean=q['mean'],std=q['std'],context_mean=cm,context_std=cs,seed=seed,bootstrap_counts=counts,epochs=c['epochs'],mapped_kind=c.get('mapped_kind')),ck)
+        replay=make_model(data.shape[0],c)
         replay.load_state_dict(torch.load(ck,map_location='cpu',weights_only=False)['state_dict'])
+        replay.eval()
         np.testing.assert_array_equal(linear_prediction(replay,q,co,data.shape,full),score)
         if reference:
             if c.get('validation_checkpoint_pattern'):
