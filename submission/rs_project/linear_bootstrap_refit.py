@@ -33,6 +33,7 @@ def fit_heads(data,flat,full,stats,served,c,out,reference=None):
         rng=np.random.default_rng(seed)
         counts=np.bincount(rng.integers(0,data.shape[0],data.shape[0]),minlength=data.shape[0])
         qw=torch.as_tensor(counts[flat['users']],device='cuda',dtype=torch.float32)
+        if c.get('ndcg_query_weight'):qw*=q['truth'].sum(1)/q['idcg']
         for ep in range(c['epochs']):
             pred=m(q['train'],q['mask'],users,cx);mass=q['truth'].sum(1)
             if c.get('objective')=='independent':

@@ -163,3 +163,6 @@
 !/submission/configs/v29_fit.json
 !/submission/scripts/submit_linear_independent.sh
 !/submission/slurm/linear_independent_refit.sbatch
+!/submission/configs/v30_fit.json
+!/submission/scripts/submit_linear_ndcg.sh
+!/submission/slurm/linear_ndcg_refit.sbatch
