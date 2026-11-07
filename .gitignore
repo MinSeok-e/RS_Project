@@ -150,3 +150,9 @@
 !/submission/configs/v26.json
 !/submission/slurm/context_refit.sbatch
 !/submission/scripts/submit_context_refit.sh
+!/submission/rs_project/linear_ae.py
+!/submission/rs_project/linear_ae_features.py
+!/submission/rs_project/linear_bootstrap_refit.py
+!/submission/configs/v27_fit.json
+!/submission/scripts/submit_linear_bootstrap.sh
+!/submission/slurm/linear_bootstrap_refit.sbatch
