@@ -1,0 +1,18 @@
+{
+ "historical_features":"results/linear29_features_89637/features",
+ "parent_full":"results/context_final_20261106T185911_2604594",
+ "validation_heads":"results/linear30_recipes_89713",
+ "validation_shared":"results/round25_alt_audit_89053/bag_raw_v24_blend.npz",
+ "validation_ensemble":"results/linear30_recipes_89713/independent_shared4_best_predictions.npz",
+ "v24_scores":"results/v24_export/scores.npy",
+ "seeds":[2020,2021,2022,2023],
+ "epochs":100,
+ "objective":"independent",
+ "validation_checkpoint_pattern":"independent{seed}.pt",
+ "learning_rate":0.01,
+ "user_penalty":10.0,
+ "context_penalty":1.0,
+ "head_weight":0.4,
+ "selected_validation_ndcg20":0.26814097399227477,
+ "keyword":"Hybrid_IndependentLinear_RLAE_DEQL_Bag4"
+}

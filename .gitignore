@@ -160,3 +160,6 @@
 !/submission/configs/v28.json
 !/submission/scripts/submit_linear_anchor.sh
 !/submission/slurm/linear_anchor_export.sbatch
+!/submission/configs/v29_fit.json
+!/submission/scripts/submit_linear_independent.sh
+!/submission/slurm/linear_independent_refit.sbatch

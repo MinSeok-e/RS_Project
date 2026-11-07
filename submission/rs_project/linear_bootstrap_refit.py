@@ -35,7 +35,10 @@ def fit_heads(data,flat,full,stats,served,c,out,reference=None):
         qw=torch.as_tensor(counts[flat['users']],device='cuda',dtype=torch.float32)
         for ep in range(c['epochs']):
             pred=m(q['train'],q['mask'],users,cx);mass=q['truth'].sum(1)
-            per=-(torch.log_softmax(pred,dim=1)*q['truth']).sum(1)/mass.clamp_min(1e-8)
+            if c.get('objective')=='independent':
+                neg=q['mask']&~q['truth'].bool();ln=torch.logsumexp(pred.masked_fill(~neg,-1e4),dim=1)
+                per=(torch.nn.functional.softplus(ln[:,None]-pred)*q['truth']).sum(1)/mass.clamp_min(1e-8)
+            else:per=-(torch.log_softmax(pred,dim=1)*q['truth']).sum(1)/mass.clamp_min(1e-8)
             loss=(per*qw*(mass>0)).sum()/(qw*(mass>0)).sum()+m.penalty(c)
             assert torch.isfinite(loss)
             opt.zero_grad(set_to_none=True);loss.backward();opt.step()
@@ -46,8 +49,13 @@ def fit_heads(data,flat,full,stats,served,c,out,reference=None):
         replay.load_state_dict(torch.load(ck,map_location='cpu',weights_only=False)['state_dict'])
         np.testing.assert_array_equal(linear_prediction(replay,q,co,data.shape,full),score)
         if reference:
-            old=arrays(Path(reference)/f'both{seed}_head_best_predictions.npz')
-            np.testing.assert_array_equal(score,old['scores'])
+            if c.get('validation_checkpoint_pattern'):
+                old=torch.load(Path(reference)/c['validation_checkpoint_pattern'].format(seed=seed),map_location='cpu',weights_only=False)
+                for key,value in m.state_dict().items():np.testing.assert_array_equal(value.numpy(),old['state_dict'][key].numpy())
+                np.testing.assert_array_equal(q['mean'],old['mean']);np.testing.assert_array_equal(q['std'],old['std'])
+            else:
+                old=arrays(Path(reference)/f'both{seed}_head_best_predictions.npz')
+                np.testing.assert_array_equal(score,old['scores'])
         scores.append(score)
         del m,replay,opt;torch.cuda.empty_cache()
         print('HEAD',out.name,seed,flush=True)
