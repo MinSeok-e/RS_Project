@@ -170,3 +170,7 @@
 !/submission/configs/v31.json
 !/submission/scripts/submit_linear_dual.sh
 !/submission/slurm/linear_dual_export.sbatch
+!/submission/rs_project/history_gate_export.py
+!/submission/configs/v32.json
+!/submission/scripts/submit_history_gate.sh
+!/submission/slurm/history_gate_export.sbatch
