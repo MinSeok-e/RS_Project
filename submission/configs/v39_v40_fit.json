@@ -1,0 +1,12 @@
+{
+ "features":"results/linear29_features_89637/features",
+ "parent_full":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "validation_heads":"report/round42/consistency",
+ "validation_shared":"results/round25_alt_audit_89053/bag_raw_v24_blend.npz",
+ "v24_scores":"results/v24_export/scores.npy",
+ "residual_scores":"results/context_final_20261106T185911_2604594/residual_mean.npy",
+ "exports":[
+  {"version":"v39","method":"consistency","validation_predictions":"report/round42/consistency/predictions.npz","validation_ndcg20":0.26883579192199875,"keyword":"Hybrid_Quadratic_NoiseConsistency_Bag4"},
+  {"version":"v40","method":"dual_ridge","validation_predictions":"report/round42/dual_ridge/fold2.npz","validation_ndcg20":0.15581968616203573,"keyword":"DualRidge_UserItem_lambda300"}
+ ]
+}

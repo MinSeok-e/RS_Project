@@ -186,3 +186,8 @@
 !/submission/configs/v37_v38_fit.json
 !/submission/slurm/directau_transfer_refit.sbatch
 !/submission/scripts/submit_directau_transfer.sh
+!/submission/rs_project/consistency_dual.py
+!/submission/rs_project/consistency_dual_refit.py
+!/submission/configs/v39_v40_fit.json
+!/submission/slurm/consistency_dual_refit.sbatch
+!/submission/scripts/submit_consistency_dual.sh
