@@ -181,3 +181,8 @@
 !/submission/configs/v36_fit.json
 !/submission/scripts/submit_mapped_linear.sh
 !/submission/slurm/mapped_linear_refit.sbatch
+!/submission/rs_project/directau_transfer.py
+!/submission/rs_project/directau_transfer_refit.py
+!/submission/configs/v37_v38_fit.json
+!/submission/slurm/directau_transfer_refit.sbatch
+!/submission/scripts/submit_directau_transfer.sh

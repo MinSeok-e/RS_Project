@@ -1,0 +1,12 @@
+{
+  "seeds": [2020, 2021],
+  "epochs": 20,
+  "validation_heads": "results/round38_directau_92075",
+  "validation_specialist": "results/round38_directau_92075/directau_best_predictions.npz",
+  "validation_base": "results/round32_search_89902/quadratic_shared4_best_predictions.npz",
+  "base_manifest": "results/mapped_linear_final_20261107T134135_57640_v33/manifest.json",
+  "exports": [
+    {"version": "v37", "method": "one_slot", "amount": 100, "validation_ndcg20": 0.2685166466320656, "validation_predictions": "results/round39_rare_transfer_92117/one_slot_best_predictions.npz", "keyword": "Hybrid_DirectAU_RareOneSlot"},
+    {"version": "v38", "method": "history_gate", "amount": 0.1, "validation_ndcg20": 0.2689247039852087, "validation_predictions": "results/round39_rare_transfer_92117/history_gate_best_predictions.npz", "keyword": "Hybrid_DirectAU_RareHistoryGate"}
+  ]
+}
