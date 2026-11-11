@@ -1,0 +1,12 @@
+{
+  "features": "results/linear29_features_89637/features",
+  "parent_full": "results/mapped_linear_final_20261107T134135_57640_v33",
+  "parent_input_seal": "results/consistency_dual_20261110T121105_3853626/v39/input_hashes.json",
+  "validation_heads": "report/round44/query_macro_weight",
+  "validation_predictions": "report/round44/query_macro_weight/predictions.npz",
+  "validation_shared": "results/round25_alt_audit_89053/bag_raw_v24_blend.npz",
+  "v24_scores": "results/v24_export/scores.npy",
+  "residual_scores": "results/context_final_20261106T185911_2604594/residual_mean.npy",
+  "fit": {"seeds": [2020, 2021, 2022, 2023], "epochs": 100, "lr": 0.01, "user_penalty": 10.0, "context_penalty": 1.0, "gradient_clip": 100},
+  "selected_export": {"version": "v41", "method": "query_macro_weight", "validation_ndcg20": 0.26925870122333023, "keyword": "Hybrid_Quadratic_UserBalanced_Bag4"}
+}

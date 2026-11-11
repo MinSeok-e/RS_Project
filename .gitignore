@@ -191,3 +191,8 @@
 !/submission/configs/v39_v40_fit.json
 !/submission/slurm/consistency_dual_refit.sbatch
 !/submission/scripts/submit_consistency_dual.sh
+!/submission/rs_project/user_balanced.py
+!/submission/rs_project/user_balanced_refit.py
+!/submission/configs/v41_fit.json
+!/submission/slurm/user_balanced_refit.sbatch
+!/submission/scripts/submit_user_balanced.sh
