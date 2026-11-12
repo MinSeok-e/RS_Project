@@ -1,0 +1,12 @@
+{
+ "validation_prepared":"report/round48/prepared.pt",
+ "validation_predictions":"report/round48/ease_tail_expansion/predictions.npz",
+ "validation_heads":"report/round48/ease_tail_expansion",
+ "validation_input_seal":"report/round48/input_hashes.json",
+ "validation_raw_rows":"report/round48",
+ "historical_features":"results/linear29_features_89637/features",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "parent_feature_cache":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "fit":{"seeds":[2020,2021,2022,2023],"epochs":150,"lr":0.01,"candidate_count":100,"rare_max_count":5,"teacher_mse":0.1,"global_delta_l2":0.001,"user_l2":10,"context_l2":1,"gradient_clip":100},
+ "selected_export":{"version":"v42","method":"ease_tail_expansion","validation_ndcg20":0.26929888619409437,"keyword":"Hybrid_EASE_RareCandidate_Bag4"}
+}

@@ -196,3 +196,9 @@
 !/submission/configs/v41_fit.json
 !/submission/slurm/user_balanced_refit.sbatch
 !/submission/scripts/submit_user_balanced.sh
+!/submission/rs_project/rare_candidate.py
+!/submission/rs_project/rare_candidate_refit.py
+!/submission/configs/v42_fit.json
+!/submission/slurm/rare_candidate_refit.sbatch
+!/submission/scripts/submit_rare_candidate.sh
+!/submission/tests/test_rare_candidate.py
