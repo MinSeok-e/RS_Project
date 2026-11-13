@@ -202,3 +202,9 @@
 !/submission/slurm/rare_candidate_refit.sbatch
 !/submission/scripts/submit_rare_candidate.sh
 !/submission/tests/test_rare_candidate.py
+!/submission/rs_project/top_validation_models.py
+!/submission/rs_project/top_validation_refit.py
+!/submission/configs/v43_v46_fit.json
+!/submission/scripts/submit_top_validation.sh
+!/submission/slurm/top_validation_refit.sbatch
+!/submission/tests/test_top_validation.py

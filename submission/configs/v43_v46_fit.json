@@ -1,0 +1,16 @@
+{
+ "historical_features":"results/linear29_features_89637/features",
+ "full_feature_cache":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "rare_parent_full":"results/rare_candidate_20261112T041655_1838925",
+ "fit":{"epochs":100,"lr":0.01,"seeds":[2020,2021,2022,2023],"user_penalty":10.0,"context_penalty":1.0,"gradient_clip":100},
+ "rare_epochs":150,
+ "supervision":["censor_later_positives","soft_later_targets","macro_ndcg_mass","macro_independent_positive","temporal_jackknife"],
+ "jackknife":"One omitted-history-fold model per available fold; validation5models, finalfullfit6models, seed2020+fold. Same rule extended to the added fullfit historical window.",
+ "exports":[
+  {"version":"v43","method":"supervision_consensus","validation_ndcg20":0.2693426370321165,"keyword":"Hybrid_SupervisionConsensus","reference":"report/round52/anchor_supervision_consensus/predictions.npz"},
+  {"version":"v44","method":"macro_consistency","validation_ndcg20":0.2692646412263822,"keyword":"Hybrid_UserBalanced_Consistency_Bag4","reference":"report/round46/macro_consistency/predictions.npz"},
+  {"version":"v45","method":"neighbor_tail_expansion","validation_ndcg20":0.2692599468581,"keyword":"Hybrid_Neighbor_RareCandidate_Bag4","reference":"report/round48/neighbor_tail_expansion/predictions.npz"},
+  {"version":"v46","method":"graph_tail_expansion","validation_ndcg20":0.2692597266018077,"keyword":"Hybrid_Graph_RareCandidate_Bag4","reference":"report/round48/graph_tail_expansion/predictions.npz"}
+ ]
+}
