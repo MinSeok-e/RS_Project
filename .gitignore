@@ -208,3 +208,9 @@
 !/submission/scripts/submit_top_validation.sh
 !/submission/slurm/top_validation_refit.sbatch
 !/submission/tests/test_top_validation.py
+!/submission/rs_project/segmented_models.py
+!/submission/rs_project/segmented_refit.py
+!/submission/configs/v47_v56_fit.json
+!/submission/scripts/submit_segmented.sh
+!/submission/slurm/segmented_refit.sbatch
+!/submission/tests/test_segmented.py

@@ -1,0 +1,28 @@
+{
+ "parent_batch":"results/top_validation_20261113T055757_1527299",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "rare_parent_full":"results/rare_candidate_20261112T041655_1838925",
+ "historical_features":"results/linear29_features_89637/features",
+ "full_feature_cache":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "fit":{"epochs":100,"lr":0.01,"seeds":[2020,2021,2022,2023],"gradient_clip":100,"user_penalty":10.0,"context_penalty":1.0},
+ "rare_epochs":150,
+ "supervision":["censor_later_positives","soft_later_targets","macro_ndcg_mass","macro_independent_positive","temporal_jackknife"],
+ "selected_heads":["history_group_dro","history_three_experts","rating_two_channel","rating_stratified_ce","support_stratified_ce"],
+ "history_experts":{"centers":[20,80,300],"width":0.8,"penalty":1.0},
+ "history_dro":{"boundaries":[20,50,100,200],"eta":0.03,"floor":0.05,"reference":"Four-seed omitted-history-fold macroCE teacher. Five folds in validation, six in full fit; omit each complete query fold before training. No outer early stopping."},
+ "rating_channels":{"threshold":2.5,"prior_smoothing":[2,4],"mixture_ce":0.5,"conditional_ce":0.5,"delta_global_penalty":0.01,"delta_context_penalty":1.0},
+ "stratified":{"original_mass":0.5,"balanced_mass":0.5,"rating_boundaries":[2.5,3.5],"support_boundaries":[5,20,50]},
+ "rare_ranking":{"positive_weight":2.0,"boundary_weight":0.2,"boundary_negatives":20,"old_rare_teacher_share":0.5,"teacher_mse":0.1,"lr":0.01,"epochs":150,"fused_candidates":100},
+ "exports":[
+  {"version":"v47","method":"union_rare_weight","validation_ndcg20":0.26919716236375413,"keyword":"Hybrid_RareWeighted_Expansion_Bag4","reference":"report/round48/union_rare_weight/predictions.npz"},
+  {"version":"v48","method":"history_group_dro","validation_ndcg20":0.2690799435913226,"keyword":"Hybrid_HistoryGroupDRO_Consensus","reference":"report/round57/history_group_dro/predictions.npz"},
+  {"version":"v49","method":"history_three_experts","validation_ndcg20":0.2690746574058515,"keyword":"Hybrid_HistoryExperts_Consensus","reference":"report/round57/history_three_experts/predictions.npz"},
+  {"version":"v50","method":"anchor_jackknife","validation_ndcg20":0.268966735812628,"keyword":"Hybrid_TemporalJackknife_Anchor","reference":"report/round52/anchor_jackknife/predictions.npz"},
+  {"version":"v51","method":"three_objective_heads","validation_ndcg20":0.26894427632455986,"keyword":"Hybrid_ThreeObjective_HeadAverage","reference":"report/round52/three_objective_heads/predictions.npz"},
+  {"version":"v52","method":"rating_two_channel","validation_ndcg20":0.26887225005747484,"keyword":"Hybrid_RatingTwoChannel_Consensus","reference":"report/round57/rating_two_channel/predictions.npz"},
+  {"version":"v53","method":"union_boundary_ranking","validation_ndcg20":0.26886487276660237,"keyword":"Hybrid_RareBoundary_Expansion_Bag4","reference":"report/round48/union_boundary_ranking/predictions.npz"},
+  {"version":"v54","method":"rating_stratified_ce","validation_ndcg20":0.26884027221389284,"keyword":"Hybrid_RatingBalanced_Consensus","reference":"report/round57/rating_stratified_ce/predictions.npz"},
+  {"version":"v55","method":"anchor_independent","validation_ndcg20":0.268722799243714,"keyword":"Hybrid_IndependentPositive_Anchor","reference":"report/round52/anchor_independent/predictions.npz"},
+  {"version":"v56","method":"support_stratified_ce","validation_ndcg20":0.2686988729567667,"keyword":"Hybrid_SupportBalanced_Consensus","reference":"report/round57/support_stratified_ce/predictions.npz"}
+ ]
+}
