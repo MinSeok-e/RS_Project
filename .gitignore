@@ -248,3 +248,10 @@
 !/submission/scripts/submit_contractive_rating.sh
 !/submission/slurm/contractive_rating_refit.sbatch
 !/submission/slurm/contractive_rating_verify.sbatch
+!/submission/rs_project/ordered_rating.py
+!/submission/rs_project/ordered_rating_refit.py
+!/submission/configs/v62_fit.json
+!/submission/tests/test_ordered_rating.py
+!/submission/scripts/submit_ordered_rating.sh
+!/submission/slurm/ordered_rating_refit.sbatch
+!/submission/slurm/ordered_rating_verify.sbatch
