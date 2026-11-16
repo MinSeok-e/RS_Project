@@ -220,3 +220,10 @@
 !/submission/scripts/submit_context_kernel.sh
 !/submission/slurm/context_kernel_refit.sbatch
 !/submission/tests/test_context_kernel.py
+!/submission/rs_project/future_rare.py
+!/submission/rs_project/future_rare_refit.py
+!/submission/configs/v58_fit.json
+!/submission/scripts/submit_future_rare.sh
+!/submission/slurm/future_rare_refit.sbatch
+!/submission/tests/test_future_rare.py
+!/submission/slurm/future_rare_features.sbatch

@@ -1,0 +1,18 @@
+{
+ "version":58,"keyword":"Hybrid_FutureRare_Correction_Expansion","selected_validation_ndcg20":0.269363663358622,
+ "reference":"report/round65/future_rare_expansion/predictions.npz",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "parent_batch":"results/top_validation_20261113T055757_1527299",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "rare_parent_full":"results/rare_candidate_20261112T041655_1838925",
+ "historical_features":"results/linear29_features_89637/features",
+ "full_feature_cache":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "future_backend":"RTX3090 for float64 retrieval and score files; TitanRTX for original-head/correction/student reproduction. Preserve original backend perstage because tiny nearzero differences affect rank features.",
+ "seeds":[2020,2021,2022,2023],"correction_epochs":100,"student_epochs":150,"reg":300,
+ "rare_support":[1,5],"new_candidates":100,
+ "future":"Exact zero-diagonal ridge toward EASE300 prior; historical40/60/80percent prefixes predict nextceil25percent prefixlength, with1/3rowweights.",
+ "correction":"Frozen original user-macro quadratic heads plus learned global/context weights on priorRRF/zscore only forsupport1..5. Normalizers fromhistoricaltrainingqueries.",
+ "extension":"Preserve correctedoldheadscores, appendtop100positivefuture-scoredrareitems. Quadratic29feature student,macroCE+.1teacherMSE,projectedinitialization. Auxiliaryproposalunion retained only fornormalization andprojection.",
+ "fusion":"0.5*(0.6sharedRRF+0.4expandedheadRRF)+0.5mean(originalfive supervisedensembles)",
+ "limits":"Tiny repeated-holdout improvement; inheritedlegacyfeatures notstrictlytemporal. Historicalteacher in-sample; noouterlabelsused in validation fitting. Fullfitusesall80621interactions, nofullfitvalidation score."
+}
