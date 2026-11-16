@@ -1,0 +1,12 @@
+{
+  "keyword": "Hybrid_LRecSq_UserRidge",
+  "regularization": 100.0,
+  "component_weight": 0.05,
+  "selected_validation_ndcg20": 0.2702050071834259,
+  "reference": "report/round136/lrec_square/fusion.npz",
+  "reference_component": "report/round136/lrec_square/fold2.npz",
+  "reference_checkpoint": "report/round136/lrec_square/fold2.pt",
+  "reference_parent": "report/round127/gradnorm/predictions.npz",
+  "parent_reference_full": "results/gradient_balance_20261116T185830_3864741",
+  "parent_scores_sha256": "f2870f2646069fdeb180ddf1ea5d0c54c709c00e363d0e15101157e079509cf0"
+}

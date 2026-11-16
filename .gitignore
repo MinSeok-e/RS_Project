@@ -276,3 +276,10 @@
 !submission/scripts/submit_gradient_balance.sh
 !submission/slurm/gradient_balance_refit.sbatch
 !submission/slurm/gradient_balance_verify.sbatch
+!submission/rs_project/lrec_square.py
+!submission/rs_project/lrec_square_refit.py
+!submission/configs/v66_fit.json
+!submission/tests/test_lrec_square.py
+!submission/scripts/submit_lrec_square.sh
+!submission/slurm/lrec_square_refit.sbatch
+!submission/slurm/lrec_square_verify.sbatch
