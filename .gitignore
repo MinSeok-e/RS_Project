@@ -234,3 +234,10 @@
 !/submission/scripts/submit_served_population.sh
 !/submission/slurm/served_population_refit.sbatch
 !/submission/slurm/served_population_verify.sbatch
+!/submission/rs_project/oof_rating_residual.py
+!/submission/rs_project/oof_rating_refit.py
+!/submission/configs/v60_fit.json
+!/submission/tests/test_oof_rating_residual.py
+!/submission/scripts/submit_oof_rating.sh
+!/submission/slurm/oof_rating_refit.sbatch
+!/submission/slurm/oof_rating_verify.sbatch

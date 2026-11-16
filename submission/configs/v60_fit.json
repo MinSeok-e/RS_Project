@@ -1,0 +1,13 @@
+{
+ "version":60,"keyword":"Hybrid_OOF_RatingResidual_Consensus","selected_validation_ndcg20":0.26974585688252106,
+ "reference":"report/round77/oof_aux_anchor_consensus/predictions.npz",
+ "reference_parent":"report/round74/served_anchor_consensus/predictions.npz",
+ "parent_reference_full":"results/served_population_20261116T124819_3269223",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "parent_batch":"results/top_validation_20261113T055757_1527299",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "seeds":[2020,2021,2022,2023],"methods":["oof_binary","oof_rating4","oof_ordinal9"],"epochs":60,
+ "fit":"Frozen quadratic parent, 16-unit residual MLP, Adam.001, macro-user-bootstrap CE+.1 residual MSE+.0001 weight L2. Same-seed omitted-query-fold teacher inputs during training. Positive-only auxiliary rating>=4 or 9 cumulative rating thresholds, weight1. Unknown ratings never negatives.",
+ "fusion":".5previousv59final+.5equalmean3newfinals. Each newfinal=.5*(.6shared+.4headRRF)+.5mean5supervision. No blend sweep.",
+ "limits":"Query-fold-excluded is not strictly temporal or user-disjoint; inherited feature caveats remain. Reused local holdout, no Public hyperparameter tuning. Full fit80621 interactions,3660 queries; no holdout metric after full fit."
+}
