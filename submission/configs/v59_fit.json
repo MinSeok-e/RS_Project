@@ -1,0 +1,13 @@
+{
+ "version":59,"keyword":"Hybrid_ServedPopulation_Consensus","selected_validation_ndcg20":0.2693936259569368,
+ "reference":"report/round74/served_anchor_consensus/predictions.npz",
+ "reference_parent":"report/round65/future_rare_expansion/predictions.npz",
+ "parent_reference_full":"results/future_rare_20261116T105817_3367092",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "parent_batch":"results/top_validation_20261113T055757_1527299",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "seeds":[2020,2021,2022,2023],"methods":["served_only","served_support25","served_shared_adapt"],
+ "fit":"100epochs Adam.01 original macro-bootstrap CE; test.csv user weight1, others0 or.25. Shared adaptation freezes original per-user weights and updates global/context20epochs Adam.001 with.1distance-to-parent penalty.",
+ "fusion":"50percent previousv58 finalscore +50percent equalmean3newconsensusmatrices; each newconsensus=.5*(.6shared+.4headRRF)+.5mean5supervision. Outside observed588testusers keep previousv58prediction.",
+ "limits":"All610user validation unchanged. Test-user identities are known inputs; no hidden relevance used. Tiny reused-holdout gain does not establish generalization. Fullfit80621interactions,3660historicalqueries; no evaluation on formerholdout afterfullfit."
+}

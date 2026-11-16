@@ -227,3 +227,10 @@
 !/submission/slurm/future_rare_refit.sbatch
 !/submission/tests/test_future_rare.py
 !/submission/slurm/future_rare_features.sbatch
+!/submission/rs_project/served_population.py
+!/submission/rs_project/served_population_refit.py
+!/submission/configs/v59_fit.json
+!/submission/tests/test_served_population.py
+!/submission/scripts/submit_served_population.sh
+!/submission/slurm/served_population_refit.sbatch
+!/submission/slurm/served_population_verify.sbatch
