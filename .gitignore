@@ -214,3 +214,9 @@
 !/submission/scripts/submit_segmented.sh
 !/submission/slurm/segmented_refit.sbatch
 !/submission/tests/test_segmented.py
+!/submission/rs_project/context_kernel.py
+!/submission/rs_project/context_kernel_refit.py
+!/submission/configs/v57_fit.json
+!/submission/scripts/submit_context_kernel.sh
+!/submission/slurm/context_kernel_refit.sbatch
+!/submission/tests/test_context_kernel.py
