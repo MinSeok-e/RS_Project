@@ -255,3 +255,10 @@
 !/submission/scripts/submit_ordered_rating.sh
 !/submission/slurm/ordered_rating_refit.sbatch
 !/submission/slurm/ordered_rating_verify.sbatch
+!submission/rs_project/cdf_rating.py
+!submission/rs_project/cdf_rating_refit.py
+!submission/configs/v63_fit.json
+!submission/tests/test_cdf_rating.py
+!submission/scripts/submit_cdf_rating.sh
+!submission/slurm/cdf_rating_refit.sbatch
+!submission/slurm/cdf_rating_verify.sbatch
