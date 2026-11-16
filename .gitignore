@@ -262,3 +262,10 @@
 !submission/scripts/submit_cdf_rating.sh
 !submission/slurm/cdf_rating_refit.sbatch
 !submission/slurm/cdf_rating_verify.sbatch
+!submission/rs_project/confidence_anchor.py
+!submission/rs_project/confidence_anchor_refit.py
+!submission/configs/v64_fit.json
+!submission/tests/test_confidence_anchor.py
+!submission/scripts/submit_confidence_anchor.sh
+!submission/slurm/confidence_anchor_refit.sbatch
+!submission/slurm/confidence_anchor_verify.sbatch
