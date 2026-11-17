@@ -1,0 +1,18 @@
+{
+ "keyword":"Hybrid_Warmup10_Lookahead_GradNorm_LRecSq",
+ "selected_validation_ndcg20":0.27049030696955667,
+ "reference":"report/round156/warmup_lookahead/predictions.npz",
+ "reference_parent":"report/round74/served_anchor_consensus/predictions.npz",
+ "parent_reference_full":"results/served_population_20261116T124819_3269223",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "parent_batch":"results/top_validation_20261113T055757_1527299",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "linear_full":"results/lrec_square_20261116T194802_1604659",
+ "linear_reference":"report/round136/lrec_square/fold2.npz",
+ "linear_checkpoint_sha256":"96332d8e3dd864d0de42fd18c38290d0da9cdc2c1362b83cc0ed8147bf0432c3",
+ "seeds":[2020,2021,2022,2023],"methods":["oof_binary","oof_rating4","categorical_crps"],"epochs":60,
+ "fit":"Original GradNorm/confidence/Jacobian/rating losses and Adam .001 with ten-step linear learning-rate warmup (.0001 to .001), and Lookahead network-weight interpolation every5steps alpha.5. Adam moments and GradNorm taskweight optimizer unchanged. Frozen parents excluded. Final slow weights used. No early stopping or selected schedule.",
+ "fusion":"Same v66 formula: .95*(.5v59+.5equalmean3anchoredbranchoutputs)+.05LRecSqRRF. LRecSq uses fixed lambda100, refitted and audited in v66.",
+ "source":"https://arxiv.org/abs/1907.08610",
+ "limits":"Local adaptation, not published MovieLens reproduction. Reused holdout, inherited feature-cache temporal limits, small exploratory gain. No Public parameter selection. Full80621interactions/3660queries; no independent holdout after full refit."
+}

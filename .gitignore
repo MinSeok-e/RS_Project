@@ -290,3 +290,10 @@
 !submission/scripts/submit_lookahead_balance.sh
 !submission/slurm/lookahead_balance_refit.sbatch
 !submission/slurm/lookahead_balance_verify.sbatch
+!submission/rs_project/warmup_lookahead.py
+!submission/rs_project/warmup_lookahead_refit.py
+!submission/configs/v68_fit.json
+!submission/tests/test_warmup_lookahead.py
+!submission/scripts/submit_warmup_lookahead.sh
+!submission/slurm/warmup_lookahead_refit.sbatch
+!submission/slurm/warmup_lookahead_verify.sbatch
