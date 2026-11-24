@@ -297,3 +297,10 @@
 !submission/scripts/submit_warmup_lookahead.sh
 !submission/slurm/warmup_lookahead_refit.sbatch
 !submission/slurm/warmup_lookahead_verify.sbatch
+!submission/rs_project/positive_focus.py
+!submission/rs_project/positive_focus_refit.py
+!submission/configs/v69_fit.json
+!submission/tests/test_positive_focus.py
+!submission/scripts/submit_positive_focus.sh
+!submission/slurm/positive_focus_refit.sbatch
+!submission/slurm/positive_focus_verify.sbatch
