@@ -1,0 +1,19 @@
+{
+ "version":73,
+ "keyword":"Hybrid_AbsEASE_TailRecalibration_Bag4",
+ "selected_validation_ndcg20":0.27068062505141455,
+ "reference":"report/round278/abs_tail_recalibration/predictions.npz",
+ "reference_parent":"report/round264/gates/disagreement_tree/predictions.npz",
+ "selection_audit":"report/round278/audit.json",
+ "parent_reference_full":"results/disagreement_quality_20261124T142155_4115136",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "parent_full":"results/user_balanced_20261111T050405_3003664",
+ "historical_features":"results/linear29_features_89637/features",
+ "full_feature_cache":"results/mapped_linear_final_20261107T134135_57640_v33",
+ "seeds":[2020,2021,2022,2023],"epochs":100,"added_candidates":50,
+ "retrieval":"EASE300 in float64, coefficients rounded12decimals, absolute coefficients applied to binaryhistory. Addtop50unseen fit-active support1..5 movies outsideexistingpool. No newdataset or externalmetadata.",
+ "features":"26prefix-local CF/history features plus signed/absolute EASE raw,zscore,RRF,rareRRF;34total. Normalize on historical expandedpool;14userhistory context. Independent omitted-query-fold quadratic teacher perseed; preserve nonrareold logits.",
+ "training":"Quadratic linear Student, user/context-conditioned. Ridge1 teacherprojection,100Adam.01,macrobootstrapCE+.1oldpoolMSE,global.001/user10/context1 penalties. Full refit uses6historicalqueries peruser,80621observations.",
+ "fusion":"v72scores+.1*(RRFmean4expandedheads-RRFmean4oldteachers). No blend search.",
+ "limits":"Very small exploratory localgain on repeatedly reusedholdout. No newrareitem reachedlocaltop20; observed gain isreordering existingpool, notprovenrare-retrieval improvement. Queryfoldexcludedteachers inherit legacyCFtemporal limitations. No Publicselection; no independent oldholdout score afterfullrefit. TitanRTX execution retained for exact replay."
+}
