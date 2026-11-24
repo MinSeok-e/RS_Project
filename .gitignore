@@ -304,3 +304,7 @@
 !submission/scripts/submit_positive_focus.sh
 !submission/slurm/positive_focus_refit.sbatch
 !submission/slurm/positive_focus_verify.sbatch
+!submission/rs_project/objective_committee_export.py
+!submission/configs/v70_fit.json
+!submission/scripts/submit_objective_committee.sh
+!submission/slurm/objective_committee_export.sbatch

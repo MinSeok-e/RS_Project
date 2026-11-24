@@ -1,0 +1,10 @@
+{
+  "keyword": "Hybrid_CE_PositiveFocus20_EqualCommittee_LRecSq",
+  "selected_validation_ndcg20": 0.27061467638789494,
+  "validation_parents": ["report/round156/warmup_lookahead/predictions.npz", "report/round206/full/ce_easy20/predictions.npz"],
+  "validation_reference": "report/round219/mean_final_scores/predictions.npz",
+  "parent_manifests": ["results/warmup_lookahead_20261116T221239_3874149/manifest.json", "results/positive_focus_20261124T083811_364434/manifest.json"],
+  "recipe": "0.5 times v68 final score plus 0.5 times v69 final score, then stable Top20 after excluding already observed items. No reranking, weight search or new fitted parameters. Parent recipes are v68_fit.json and v69_fit.json.",
+  "selection": "Local NDCG only; two predetermined aggregation positions compared, final-score average selected. Public not used for parameter selection.",
+  "limits": "Small exploratory gain on heavily reused holdout; inherited temporal feature limitations. Full-data parents already trained on80621interactions and3660historicalqueries; no independent oldholdout evaluation after full fitting."
+}
