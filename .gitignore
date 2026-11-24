@@ -315,3 +315,8 @@
 !submission/scripts/submit_context_quality_gate.sh
 !submission/slurm/context_quality_refit.sbatch
 !submission/slurm/context_quality_export.sbatch
+!submission/rs_project/disagreement_quality.py
+!submission/rs_project/disagreement_quality_refit.py
+!submission/configs/v72_fit.json
+!submission/scripts/submit_disagreement_quality.sh
+!submission/slurm/disagreement_quality.sbatch
