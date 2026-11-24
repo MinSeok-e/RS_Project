@@ -308,3 +308,10 @@
 !submission/configs/v70_fit.json
 !submission/scripts/submit_objective_committee.sh
 !submission/slurm/objective_committee_export.sbatch
+!submission/rs_project/context_quality_gate.py
+!submission/rs_project/context_quality_refit.py
+!submission/rs_project/context_quality_export.py
+!submission/configs/v71_fit.json
+!submission/scripts/submit_context_quality_gate.sh
+!submission/slurm/context_quality_refit.sbatch
+!submission/slurm/context_quality_export.sbatch

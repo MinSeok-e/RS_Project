@@ -1,0 +1,14 @@
+{
+  "keyword": "Hybrid_ContextQualityGate_CE_PositiveFocus20_LRecSq",
+  "selected_validation_ndcg20": 0.27063317543177995,
+  "validation_parents": ["report/round156/warmup_lookahead/predictions.npz", "report/round206/full/ce_easy20/predictions.npz"],
+  "validation_reference": "report/round257/gates/context/predictions.npz",
+  "parent_manifests": ["results/warmup_lookahead_20261116T221239_3874149/manifest.json", "results/positive_focus_20261124T083811_364434/manifest.json"],
+  "prepared_parent": "results/segmented_20261115T072129_1608539",
+  "parent_full": "results/user_balanced_20261111T050405_3003664",
+  "seeds": [2020,2021,2022,2023],
+  "fit": "For each held historical query fold train both CE and positive-focus12-head recipes for60steps. Quadratic teachers exclude both the held fold and each training query fold. Held labels have zero fit weight. Average4seeds then RRF60 over3branches. Regress focus-minus-CE held NDCG20 on14known-history context values. Threefold grouped-user CV(seed257) selects ridge alpha from .001,.01,.1,1 by MSE. Refit gate onallhistoricalqueries. Reapply this rule to3660full-dataqueries across6folds.",
+  "serving": "Focus weight=.5+.25*tanh(predictedQualityDifference/trainingStdDifference). Final=(1-weight)*auditedv68fullscore+weight*auditedv69fullscore; stable Top20 excludes already seen items. Reuse audited full-data parent checkpoints, not validation models.",
+  "selection": "Local validation only. Both constant and contextual quality gates were evaluated once; contextual gate exceeded previous local max .27061467638789494. Public not used for fit or selection.",
+  "limits": "Tiny exploratory gain on heavily reused holdout. Query-fold exclusion does not fix legacy feature temporal leakage; grouped-user CV applies to gate only. Ranker-component quality is a proxy for full-ensemble quality. No independent old-holdout evaluation after full fitting."
+}
