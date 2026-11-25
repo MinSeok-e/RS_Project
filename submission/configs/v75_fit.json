@@ -1,0 +1,60 @@
+{
+  "keyword": "Hybrid_PCTM_Rare_CE_PositiveFocus20_Equal",
+  "selected_validation_ndcg20": 0.2705570862955605,
+  "reference": "report/round299/pctm_rare_equal_committee/predictions.npz",
+  "reference_parent": "report/round74/served_anchor_consensus/predictions.npz",
+  "parent_reference_full": "results/served_population_20261116T124819_3269223",
+  "prepared_parent": "results/segmented_20261115T072129_1608539",
+  "parent_batch": "results/top_validation_20261113T055757_1527299",
+  "parent_full": "results/user_balanced_20261111T050405_3003664",
+  "linear_full": "results/lrec_square_20261116T194802_1604659",
+  "linear_reference": "report/round136/lrec_square/fold2.npz",
+  "linear_checkpoint_sha256": "96332d8e3dd864d0de42fd18c38290d0da9cdc2c1362b83cc0ed8147bf0432c3",
+  "seeds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "methods": [
+    "oof_binary",
+    "oof_rating4",
+    "categorical_crps"
+  ],
+  "epochs": 60,
+  "fit": "Two fixed past-prefix PCTM teachers. Append mean RRF, mean-score query z-score, absolute RRF disagreement. Normalize on historical candidate values; enable only support1..5. Zero-initialized3-to16 projection; fixed60epochs4seeds3ratingbranches for each CE/focus objective.",
+  "fusion": "Equal CE/focus committees with fixed .95(.5anchor+.5mean3anchored heads)+.05LRecSqRRF; no learned gate or tail recalibration.",
+  "limits": "Reused outer validation; sparse-item features do not guarantee a rare-item hit gain. No external data or Public tuning. Full-data refit has no independent old-holdout score.",
+  "selection_audit": "report/round299/pctm_rare_equal_committee/audit.json",
+  "feature_reference": "report/round299",
+  "ranker_reference": "report/round299/full",
+  "audited_parent": "results/positive_focus_20261124T083811_364434",
+  "historical_features": "results/linear29_features_89637/features",
+  "full_feature_cache": "results/mapped_linear_final_20261107T134135_57640_v33",
+  "teachers": [
+    {
+      "name": "pctm_tail",
+      "config": {
+        "window": 20,
+        "history_cap": 200,
+        "head": 7,
+        "recent_mass": 0.8,
+        "history_decay": 0.6
+      },
+      "pseudo": 0.01,
+      "boost": 0
+    },
+    {
+      "name": "pctm_horizon",
+      "config": {
+        "window": 100,
+        "history_cap": 200,
+        "head": 50,
+        "recent_mass": 0.8,
+        "history_decay": 0.95
+      },
+      "pseudo": 0.01,
+      "boost": -0.4
+    }
+  ]
+}

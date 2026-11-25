@@ -1,0 +1,18 @@
+{
+ "keyword":"Hybrid_MixtureQualityTree_AbsEASE_Tail",
+ "selected_validation_ndcg20":0.2706644829129903,
+ "quality_parent":"results/context_quality_20261124T133835_2496082",
+ "gate_parent":"results/disagreement_quality_20261124T142155_4115136",
+ "tail_parent":"results/absolute_tail_20261124T160536_3746811",
+ "prepared_parent":"results/segmented_20261115T072129_1608539",
+ "head_parents":["results/warmup_lookahead_20261116T221239_3874149","results/positive_focus_20261124T083811_364434"],
+ "validation_parents":["report/round156/warmup_lookahead/predictions.npz","report/round206/full/ce_easy20/predictions.npz"],
+ "validation_reference":"report/round300/gates/mixture_tree/predictions.npz",
+ "validation_targets":"report/round300/gates/targets.npz",
+ "validation_selection":"report/round300/gates/selection.json",
+ "validation_weights":"report/round300/gates/weights.npz",
+ "validation_gate":"report/round264/gates/disagreement_tree/predictions.npz",
+ "validation_tail":"report/round278/abs_tail_recalibration/predictions.npz",
+ "fit":"OOF target NDCG(.25CE+.75focus)-NDCG(.75CE+.25focus); same24features and grouped-user tree CV as v72. Refit on3660full-data historical queries. Preserve fixed v73 tail residual.",
+ "limits":"Component-mixture utility proxy, not full anchored-ensemble utility. Reused outer validation; no Public selection. Full-refit has no independent old-holdout evaluation. Explicitly requested submission below existing local max."
+}

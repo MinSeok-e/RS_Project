@@ -320,3 +320,12 @@
 !submission/configs/v72_fit.json
 !submission/scripts/submit_disagreement_quality.sh
 !submission/slurm/disagreement_quality.sbatch
+!submission/rs_project/mixture_quality_refit.py
+!submission/rs_project/pctm_rare.py
+!submission/rs_project/pctm_rare_features.py
+!submission/rs_project/pctm_rare_refit.py
+!submission/configs/v74_fit.json
+!submission/configs/v75_fit.json
+!submission/scripts/submit_requested_pair.sh
+!submission/slurm/mixture_requested_refit.sbatch
+!submission/slurm/pctm_requested_refit.sbatch
