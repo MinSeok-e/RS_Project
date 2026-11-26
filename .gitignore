@@ -349,3 +349,6 @@
 !/submission/rs_project/vae_forest_refit.py
 !/submission/configs/v80_fit.json
 !/submission/slurm/vae_forest_refit.sbatch
+!/submission/rs_project/vae_leaf_shrink.py
+!/submission/configs/v81_fit.json
+!/submission/slurm/vae_leaf_shrink.sbatch
