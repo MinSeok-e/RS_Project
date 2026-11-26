@@ -343,3 +343,6 @@
 !/submission/rs_project/vae_insert_refit.py
 !/submission/configs/v78_fit.json
 !/submission/slurm/vae_insert_refit.sbatch
+!/submission/rs_project/vae_candidate_weight_refit.py
+!/submission/configs/v79_fit.json
+!/submission/slurm/vae_candidate_weight_refit.sbatch
