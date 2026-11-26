@@ -1,0 +1,60 @@
+{
+  "keyword": "Hybrid_RareLargeVAE5_PositiveFocus_AbsEASE",
+  "selected_validation_ndcg20": 0.27068062505141455,
+  "reference": "report/round357/largevae_rare16_replace_focus/predictions.npz",
+  "reference_parent": "report/round74/served_anchor_consensus/predictions.npz",
+  "parent_reference_full": "results/served_population_20261116T124819_3269223",
+  "prepared_parent": "results/segmented_20261115T072129_1608539",
+  "parent_batch": "results/top_validation_20261113T055757_1527299",
+  "parent_full": "results/user_balanced_20261111T050405_3003664",
+  "linear_full": "results/lrec_square_20261116T194802_1604659",
+  "linear_reference": "report/round136/lrec_square/fold2.npz",
+  "linear_checkpoint_sha256": "96332d8e3dd864d0de42fd18c38290d0da9cdc2c1362b83cc0ed8147bf0432c3",
+  "seeds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "methods": [
+    "oof_binary",
+    "oof_rating4",
+    "categorical_crps"
+  ],
+  "epochs": 60,
+  "fit": "Half ordinary multi-positive CE plus half focused CE. Focused CE selects at most20 highest current detached-score known positives, censors other known positives, retains all valid unknowns. Initial training-only prediction-gradient norm matching scales the focused loss once per head, clipped .01..100. Fixed GradNorm/confidence/Jacobian/rating losses, Adam .001,10-step warmup, Lookahead every5steps alpha.5, four macro-user bootstrap seeds. No validation/Public scale selection.",
+  "fusion": "Replace only the positive-focus component of v73. Preserve v72 full-data disagreement gate and v73 absolute-EASE tail correction.",
+  "limits": "Exact local-best tie on reused validation. Legacy inherited temporal limitations remain. No Public-based tuning; no independent holdout metric after full refit.",
+  "feature_reference": "report/round354",
+  "focus_reference": "report/round354/full/bagvae_rare_focus",
+  "ce_full": "results/warmup_lookahead_20261116T221239_3874149",
+  "focus_full": "results/positive_focus_20261124T083811_364434",
+  "gate_full": "results/disagreement_quality_20261124T142155_4115136",
+  "tail_full": "results/absolute_tail_20261124T160536_3746811",
+  "historical_features": "results/linear29_features_89637/features",
+  "teacher_protocol": {
+    "hidden": 2000,
+    "latent": 600,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "kl_weight": 0.01,
+    "kl_warmup_epochs": 20,
+    "batch": 256,
+    "recent_half_life": 10,
+    "prefix": {
+      "sampling": "events",
+      "prefixes_per_user": 8,
+      "horizon_fraction": 0.25
+    }
+  },
+  "teacher_seeds": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "teacher_epochs": 720,
+  "teacher_fit": "Five large two-history VAE models, hidden2000/latent600, fixed720epochs. Independently fit each historical prefix and all80621rows for serving. Three inputs: RRF(mean logits), query zscore(mean logits), std(seed RRF). Normalize on historical queries, then gate to observed support1..5."
+}

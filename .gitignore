@@ -329,3 +329,9 @@
 !submission/scripts/submit_requested_pair.sh
 !submission/slurm/mixture_requested_refit.sbatch
 !submission/slurm/pctm_requested_refit.sbatch
+!/submission/rs_project/rare_vae_teacher.py
+!/submission/rs_project/rare_vae_features.py
+!/submission/rs_project/rare_vae_focus.py
+!/submission/rs_project/rare_vae_refit.py
+!/submission/configs/v76_fit.json
+!/submission/slurm/rare_vae_refit.sbatch
