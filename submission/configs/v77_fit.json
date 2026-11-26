@@ -1,0 +1,29 @@
+{
+  "version": 77,
+  "keyword": "Hybrid_VAE5_AgreementTail_Quadratic",
+  "selected_validation_ndcg20": 0.270729030699308,
+  "reference": "report/round359/full/vae_agreement_tail/predictions.npz",
+  "reference_parent": "report/round278/abs_tail_recalibration/predictions.npz",
+  "selection_audit": "report/round359/full/vae_agreement_tail/audit.json",
+  "parent_reference_full": "results/absolute_tail_20261124T160536_3746811",
+  "prepared_parent": "results/segmented_20261115T072129_1608539",
+  "parent_full": "results/user_balanced_20261111T050405_3003664",
+  "historical_features": "results/linear29_features_89637/features",
+  "full_feature_cache": "results/mapped_linear_final_20261107T134135_57640_v33",
+  "seeds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "epochs": 100,
+  "added_candidates": 50,
+  "retrieval": "Meanrawscore of5largeVAE seeds; agreement=RRF60(meanlogit)-std(RRF60(seedlogit)). Appendtop50unseen fit-support1..5 movies outsideoldpool. Historical5prefixes+outerVAE are cached auditedprefixfits; fullserving VAE fromv76usesall80621rows.",
+  "features": "39realprefix features:26CF/history+8signed/absoluteEASE+VAEraw,z,allRRF,tailRRF,seedRRFstd. Normalization/padding background is union ofoldpool,absoluteEASErare50,VAErare50,agreementrare50,VAE support1..20top50. The scored/fit candidate pool is onlyold+agreementrare50.",
+  "training": "Quadratic linear Student, user/context-conditioned. Ridge1 teacherprojection,100Adam.01,macrobootstrapCE+.1oldpoolMSE,global.001/user10/context1 penalties. Full refit uses6historicalqueries peruser,80621observations.",
+  "fusion": "v73scores+.1*(RRFmean4newtailheads-RRFmean4originalteachers). Frozen mixture; noPublic-basedselection.",
+  "limits": "Tiny gain on reusedholdout; rarehits16to15 and no addedcandidate entersTop20. Improvement is reorderingoldpool, notprovenrare-retrievalgain. Existinglegacytemporal limitations remain. Fullrefit hasnoindependentoldholdoutscore.",
+  "vae_parent": "results/rare_largevae_20261126_v76",
+  "historical_score_root": "report/round359/scores",
+  "historical_row_root": "report/round359"
+}

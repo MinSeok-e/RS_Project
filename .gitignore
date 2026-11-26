@@ -335,3 +335,7 @@
 !/submission/rs_project/rare_vae_refit.py
 !/submission/configs/v76_fit.json
 !/submission/slurm/rare_vae_refit.sbatch
+!/submission/rs_project/vae_agreement_prepare.py
+!/submission/rs_project/vae_agreement_refit.py
+!/submission/configs/v77_fit.json
+!/submission/slurm/vae_agreement_refit.sbatch
