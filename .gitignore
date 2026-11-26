@@ -339,3 +339,7 @@
 !/submission/rs_project/vae_agreement_refit.py
 !/submission/configs/v77_fit.json
 !/submission/slurm/vae_agreement_refit.sbatch
+!/submission/rs_project/vae_insert.py
+!/submission/rs_project/vae_insert_refit.py
+!/submission/configs/v78_fit.json
+!/submission/slurm/vae_insert_refit.sbatch
