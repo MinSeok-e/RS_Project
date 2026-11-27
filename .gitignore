@@ -352,3 +352,6 @@
 !/submission/rs_project/vae_leaf_shrink.py
 !/submission/configs/v81_fit.json
 !/submission/slurm/vae_leaf_shrink.sbatch
+!/submission/rs_project/forest_boundary.py
+!/submission/configs/v82_fit.json
+!/submission/slurm/forest_boundary.sbatch
