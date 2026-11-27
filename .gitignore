@@ -355,3 +355,6 @@
 !/submission/rs_project/forest_boundary.py
 !/submission/configs/v82_fit.json
 !/submission/slurm/forest_boundary.sbatch
+!/submission/rs_project/pair_boundary.py
+!/submission/configs/v83_fit.json
+!/submission/slurm/pair_boundary.sbatch
