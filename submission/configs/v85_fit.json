@@ -1,0 +1,19 @@
+{
+  "version": 85,
+  "keyword": "Hybrid_Forest_UserContextPrior",
+  "calibration_parent": "results/vae_probability_20261126_v78",
+  "forest_parent": "results/vae_forest_20261126_v80",
+  "anchor_parent": "results/vae_agreement_20261126_v77",
+  "old_insertion_parent": "results/vae_jeffreys_20261126_v81",
+  "score_parent": "results/pair_boundary_20261127_v83",
+  "reference": "report/round423/source_context_shared/predictions.npz",
+  "reference_ndcg20": 0.27098564530820674,
+  "selection_result": "report/round423/source_context_shared/results.json",
+  "strength": 20.0,
+  "method": "Two source intercepts plus shared standardized14user-context coefficients predict source hit prevalence by ridge binomial regression. Reuse64-tree forest and shrink leaves toward each query-context prior at fixedstrength20. Quantile insert rarecandidates and preservev83later corrections.",
+  "selection": "Ridge strength chosen from1e-4/1e-3/1e-2 on historical first3folds->fold4 weightedlogloss; fullprior fittedall5folds. Onlysharedcontext variant exceeds currentglobalrecord; no Public selection.",
+  "refit": "Refit context coefficients and feature normalization from all3660historicalqueries; reuse independently audited full80621row forest/student/reference caches.",
+  "limits": "Tiny exploratory gain on repeatedly reused holdout; no claim of independent generalization or improvement on Public.",
+  "prior_kind": "source_context_shared",
+  "regularization": 0.0001
+}
