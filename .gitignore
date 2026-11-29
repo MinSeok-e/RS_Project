@@ -358,3 +358,6 @@
 !/submission/rs_project/pair_boundary.py
 !/submission/configs/v83_fit.json
 !/submission/slurm/pair_boundary.sbatch
+!/submission/rs_project/candidate_source_prior.py
+!/submission/configs/v84_fit.json
+!/submission/slurm/candidate_source_prior.sbatch
