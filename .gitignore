@@ -367,3 +367,7 @@
 !/submission/rs_project/score_portfolio.py
 !/submission/configs/v86_fit.json
 !/submission/slurm/score_portfolio.sbatch
+!/submission/rs_project/pair_evidence.py
+!/submission/rs_project/deepset_bag_refit.py
+!/submission/configs/v87_fit.json
+!/submission/slurm/deepset_bag_refit.sbatch
