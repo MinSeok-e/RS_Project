@@ -364,3 +364,6 @@
 !/submission/rs_project/context_source_prior.py
 !/submission/configs/v85_fit.json
 !/submission/slurm/context_source_prior.sbatch
+!/submission/rs_project/score_portfolio.py
+!/submission/configs/v86_fit.json
+!/submission/slurm/score_portfolio.sbatch

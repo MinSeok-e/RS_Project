@@ -1,0 +1,25 @@
+{
+  "version": 86,
+  "keyword": "Hybrid_ValidationPortfolio_FoldMean",
+  "reference": "report/round429/rrf_fold_weight_average/predictions.npz",
+  "reference_ndcg20": 0.2710077223980747,
+  "selection_result": "report/round429/rrf_fold_weight_average/results.json",
+  "inputs": [
+    {
+      "parent": "results/context_source_prior_20261130_v85_refit2",
+      "weight": 0.9978712,
+      "normalization": "raw",
+      "validation": "report/round423/source_context_shared/predictions.npz",
+      "validation_sha256": "dff2196cdd9fba0e17e8cc5747d70754fc05839b5bb93cf85a993aa98186738a"
+    },
+    {
+      "parent": "results/gradient_balance_20261116T185830_3864741",
+      "weight": 0.0021288,
+      "normalization": "rrf",
+      "validation": "report/round127/gradnorm/predictions.npz",
+      "validation_sha256": "32b16425586c512135568b1d33405b08366224abf656f19b70cb082717eb36eb"
+    }
+  ],
+  "selection": "Five userfold weight optimizers averaged; ties fullvalidation-selected blend on reusedlocalNDCG. Userfold OOFscore0.2708797387 is belowv85, so this is a small selection gain, not independently confirmed improvement. No Public hyperparameter selection.",
+  "refit": "Reuse already audited full-data submittedv85andv65 predictions with fixednewweights; no additional base-model fit needed."
+}
