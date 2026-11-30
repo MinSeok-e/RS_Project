@@ -1,0 +1,14 @@
+{
+ "version":88,"keyword":"Hybrid_DeepSets_IDCG_Attention_EqualBag",
+ "reference":"report/round452/two_losses_attention.npz","reference_ndcg20":0.2728272028062278,
+ "score_parent":"results/deepset_bag_20261130_v87","feature_directory":"report/round428_session/submit87",
+ "seeds":[2020,2021,2022],"epochs":10,"alpha":0.4,
+ "members":[
+  {"name":"independent","architecture":"deepset_base","objective":"independent","selected_models":"report/round435/full/independent_positive"},
+  {"name":"idcg","architecture":"deepset_net","objective":"independent_idcg","selected_models":"report/round448/full/idcg_independent"},
+  {"name":"attention","architecture":"selfattention","objective":"independent","selected_models":"report/round440/full/selfattention_independent"}
+ ],
+ "combination":"Per-user standardize each three-seed head within candidate pool, equal average of three heads, standardize that average, alpha0.4 against standardized v87 score; reorder original candidate-score multiset.",
+ "authorization":"Explicit single-upload request overrides automatic gain/confirmation gate for this candidate only.",
+ "limitations":"Repeated local holdout selection; no independent seed confirmation for this selected combination. Inherited feature teachers are not globally forward-only."
+}

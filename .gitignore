@@ -371,3 +371,6 @@
 !/submission/rs_project/deepset_bag_refit.py
 !/submission/configs/v87_fit.json
 !/submission/slurm/deepset_bag_refit.sbatch
+!/submission/rs_project/objective_bag_refit.py
+!/submission/configs/v88_fit.json
+!/submission/slurm/objective_bag_refit.sbatch
