@@ -1,0 +1,14 @@
+{
+ "version":89,"keyword":"DeepSets_EMA_LinearRecovery_NoV88Blend",
+ "reference":"report/round458/full/recovered_ema/standalone.npz","reference_ndcg20":0.26579806657609256,
+ "selected_models":"report/round458/full/recovered_ema","selected_features":"report/round455/features.npz",
+ "feature_parent":"results/deepset_bag_20261130_v87","old_feature_directory":"report/round428_session/submit87",
+ "calibration_parent":"results/vae_probability_20261126_v78","candidate_parent":"results/vae_agreement_20261126_v77",
+ "legacy_parent":"results/segmented_20261115T072129_1608539",
+ "feature_directory":"report/submit89_standalone/features_v2",
+ "seeds":[2020,2021,2022],"epochs":5,"ema":0.98,"hidden":128,"objective":"independent",
+ "combination":"Mean raw logits of three DeepSets EMA seeds; no blending with v88 or any parent final ranking score.",
+ "features":"Expanded pool: original candidates plus50 VAE candidates/user;56 CF/VAE/context/head features+4pairwise+48legacy. For added candidates legacy36 remainzero; linear12 are recovered from the corresponding fit prefix.",
+ "authorization":"Explicit user request for one unblended candidate overrides automatic meaningful-gain gate for this submission only.",
+ "limitations":"Uses inherited model predictions as input features and three-seed averaging; not a single raw-data-only model. Reused local holdout; inherited teacher features not globally forward-only."
+}

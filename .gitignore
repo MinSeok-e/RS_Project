@@ -374,3 +374,8 @@
 !/submission/rs_project/objective_bag_refit.py
 !/submission/configs/v88_fit.json
 !/submission/slurm/objective_bag_refit.sbatch
+!/submission/rs_project/expanded_linear_features_v2.py
+!/submission/rs_project/expanded_ema_refit.py
+!/submission/configs/v89_fit.json
+!/submission/slurm/expanded_linear_features_v2.sbatch
+!/submission/slurm/expanded_ema_refit.sbatch
