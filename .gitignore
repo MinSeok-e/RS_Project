@@ -438,3 +438,9 @@
 !/submission/scripts/prepare_v93.py
 !/submission/scripts/run_v93_component.sh
 !/submission/licenses/RTDL_MLP_LICENSE.txt
+
+# v94-v95: submitted fixed median/Bayes and two-pass trajectory recipes
+!/submission/rs_project/top3_dec4_export.py
+!/submission/configs/v94.json
+!/submission/configs/v95.json
+!/submission/scripts/run_v94_v95.sh
