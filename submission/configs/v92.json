@@ -1,0 +1,17 @@
+{
+  "version": 92,
+  "keyword": "Hybrid_Mitra_Context2048",
+  "selected_validation_ndcg20": 0.27465640711303996,
+  "head": "Mitra global context2048",
+  "normalization": "rrf",
+  "alpha": 0.1,
+  "shared_parent": "reference621",
+  "full_fit_interactions": 80621,
+  "historical_queries": 3660,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "explicit_three_upload_authorization": true
+}

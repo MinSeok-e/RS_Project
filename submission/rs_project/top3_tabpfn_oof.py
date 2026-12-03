@@ -1,0 +1,22 @@
+"""User-heldout TabPFN3.5 features for a subsequently learned ranking head."""
+from . import top3_tabpfn_train as core
+import argparse,gc,json,os,time
+from pathlib import Path
+import numpy as np,torch
+from tabpfn import TabPFNClassifier
+from .data import sha256
+ROOT=Path('report/round646')
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('--fold',type=int,default=0);ap.add_argument('--pilot',action='store_true');a=ap.parse_args();assert os.getenv('SLURM_JOB_ID');start=time.monotonic();torch.set_num_threads(2);torch.use_deterministic_algorithms(True);torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False;p=json.loads((ROOT/'protocol.json').read_text());out=ROOT/('pilot' if a.pilot else 'full')/f'fold{a.fold}';out.mkdir(parents=True,exist_ok=False);assert sha256(p['feature_path'])==p['feature_sha256'];z=dict(np.load(p['feature_path']));fold=np.empty(610,int);fold[np.random.default_rng(p['fold_seed']).permutation(610)]=np.arange(610)%5;held=np.flatnonzero(fold[z['groups']%610]==a.fold);pool=np.flatnonzero(fold[z['groups']%610]!=a.fold);zz={'y':z['y'][pool],'groups':z['groups'][pool]};indices=pool[core.deps.choose(zz,{'rows':2048 if a.pilot else p['context_rows']},p['seed'])];assert not np.intersect1d(z['groups'][indices]%610,z['groups'][held]%610).size;assert np.all(fold[z['groups'][indices]%610]!=a.fold);x=np.ascontiguousarray(z['x'][indices,60:120]);y=z['y'][indices].astype(int);test=np.ascontiguousarray(np.concatenate([z['x'][held,60:120],z['outer_x'][:,60:120]]));test=test[:2048] if a.pilot else test;np.savez_compressed(out/'context.npz',x=x,y=y,indices=indices,held_rows=held,user_fold=fold);audit=json.loads(Path('report/round592/audit.json').read_text());foundation=next(m for m in audit['models'] if m['file']=='tabpfn-v3.5-fast-20260909.safetensors');assert sha256(foundation['path'])==foundation['sha256'];c={'epochs':p['epochs'],'learning_rate':p['learning_rate']};t=time.monotonic();ft=core.fit(x,y,p,c,foundation,out/'training',a.pilot);fitseconds=time.monotonic()-t;state={k:v.detach().cpu().clone() for k,v in ft.finetuned_estimator_.model_.state_dict().items()};checkpoint=max((out/'training').glob('checkpoint_*.pth'),key=lambda v:int(v.stem.rsplit('_',1)[1]));assert int(checkpoint.stem.rsplit('_',1)[1])==(1 if a.pilot else p['epochs']);del ft;gc.collect();torch.cuda.empty_cache();cfg=dict(n_estimators=2,auto_scale_n_estimators=False,model_path=str(checkpoint),device='cuda:0',inference_precision='autocast',fit_mode='fit_with_cache',memory_saving_mode=True,enable_torch_compile=False,keep_cache_on_device=True,n_preprocessing_jobs=1,random_state=p['seed']);(out/'inference.json').write_text(json.dumps(cfg,indent=2)+'\n')
+    def predict(model):
+        values=[]
+        for lo in range(0,len(test),p['predict_chunk']):
+            prob=model.predict_proba(test[lo:lo+p['predict_chunk']]);assert np.isfinite(prob).all();np.testing.assert_allclose(prob.sum(1),1,rtol=1e-6,atol=1e-6);values.append(prob[:,1])
+        return np.concatenate(values)
+    model=TabPFNClassifier(**cfg);model.fit(x,y)
+    for k,v in state.items():np.testing.assert_array_equal(v.numpy(),model.model_.state_dict()[k].detach().cpu().numpy())
+    v=predict(model);del model;gc.collect();torch.cuda.empty_cache();saved=np.load(out/'context.npz');replay=TabPFNClassifier(**json.loads((out/'inference.json').read_text()));replay.fit(saved['x'],saved['y']);np.testing.assert_array_equal(v,predict(replay));del replay;gc.collect();torch.cuda.empty_cache()
+    if a.pilot:np.savez_compressed(out/'predictions.npz',probability=v)
+    else:np.savez_compressed(out/'predictions.npz',held_rows=held,held_probability=v[:len(held)],outer_probability=v[len(held):])
+    r=dict(status='passed',fold=a.fold,pilot=a.pilot,checkpoint_exact=True,trained_weight_reload_exact=True,source_sha256=sha256(__file__),execution_sources={f:sha256(f) for f in ['submission/rs_project/top3_tabpfn_train.py','submission/rs_project/top3_tabpfn_dependencies.py']},prediction_sha256=sha256(out/'predictions.npz'),context_sha256=sha256(out/'context.npz'),checkpoint_sha256=sha256(checkpoint),feature_sha256=p['feature_sha256'],held_users=np.flatnonzero(fold==a.fold).tolist(),held_user_rows_excluded=True,context_rows=len(indices),held_rows=len(held),fit_seconds=fitseconds,seconds=time.monotonic()-start,peak_gpu_bytes=torch.cuda.max_memory_allocated(),no_outer_labels_in_fit=True,public_used=False);(out/'results.json').write_text(json.dumps(r,indent=2)+'\n');print('RESULT',json.dumps(r),flush=True)
+if __name__=='__main__':main()

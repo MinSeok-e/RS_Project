@@ -1,0 +1,13 @@
+{
+  "feature_path": "report/round469/features.npz",
+  "feature_sha256": "9c8e96feb3dbcdb287798a89e3eabeeae8a6a12fbd41446eb47e694efbad157c",
+  "seed": 2020,
+  "fold_seed": 646,
+  "folds": 5,
+  "learning_rate": 1e-05,
+  "epochs": 3,
+  "context_rows": 16384,
+  "meta_rows": 2048,
+  "predict_chunk": 1024,
+  "policy": "New learned features from official fine-tuned TabPFN3.5fast. Five user-heldout folds: all historical rows of a user excluded from that user's foundation context and fine-tuning. Original120features inherited, no claim their earlier construction globallyforward-only. No outer labels in fitting. Equal outer probability mean fixed before results. FixedFTrecipe, no validation checkpointselection; exact checkpoint/context replay. Local oldfeatures retained, no Public."
+}

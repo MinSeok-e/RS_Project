@@ -1,0 +1,17 @@
+{
+  "version": 91,
+  "keyword": "Hybrid_DeepSets_IDCG_TwoFoundations",
+  "selected_validation_ndcg20": 0.2746967961821496,
+  "head": "DeepSets IDCG 132",
+  "normalization": "score_z",
+  "alpha": 0.2,
+  "shared_parent": "reference621",
+  "full_fit_interactions": 80621,
+  "historical_queries": 3660,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "explicit_three_upload_authorization": true
+}

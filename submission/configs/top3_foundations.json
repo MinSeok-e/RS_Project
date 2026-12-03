@@ -1,0 +1,8 @@
+{
+  "TabICL": {"package":"tabicl==2.2.0","repository":"jingang/TabICL","revision":"4dcd344ece2c00be9e831fdd35bed57b5ad83e19","checkpoint":"tabicl-classifier-v2-20260212.ckpt","sha256":"bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0","estimators":2,"precision":"AMP","seed":2020},
+  "Mitra": {"package":"autogluon.tabular==1.6.3","repository":"autogluon/mitra-classifier-2","revision":"edada0d20759c58ada8c8605c25f22f6e98ea5f0","support_cache_repository":"autogluon/mitra-finetune","support_cache_revision":"b4701e8148dc33b00ed15d7086ff59816957cde4","predict_chunk":256,"precision":"float16","seed":2020,"selected_contexts":[{"name":"global","rows":2048,"features":"legacy60"},{"name":"user_cohort","clusters":16,"nearest_users":64,"local_rows":1024,"geometry":"IDF history SVD32, KMeans n_init10","features":"legacy60"}]},
+  "TabPFN": {"package":"tabpfn==10.3.0","repository":"Prior-Labs/tabpfn_3_5","revision":"06bf2ba35c80a92a3b9abb436b99cf49e7a0365e","checkpoint":"tabpfn-v3.5-fast-20260909.safetensors","epochs":3,"learning_rate":0.00001,"context_rows":16384,"meta_rows":2048,"held_user_folds":5,"fold_seed":646,"seed":2020,"estimators":2},
+  "environments": {"main":{"python":"3.10","torch":"2.3.1","numpy":"1.26","deterministic":true,"tf32":false,"CUBLAS_WORKSPACE_CONFIG":":4096:8","MLP_replay_GPU":"RTX3090"},"TabPFN":{"python":"3.12","torch":"2.10.0+cu128"}},
+  "additional_packages":["lightgbm==4.6.0","einops","einx==0.3.0","scipy","scikit-learn","threadpoolctl"],
+  "inputs":"Competition-provided interactions only. Foundation models use historical positive/negative contexts. Cached earlier submitted features and their checkpoints retain their recorded provenance."
+}

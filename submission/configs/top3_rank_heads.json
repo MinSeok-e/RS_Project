@@ -1,0 +1,95 @@
+{
+  "471": {
+    "feature_path": "report/round469/features.npz",
+    "record_ndcg20": 0.2728272028062278,
+    "submission_threshold": 0.2748272028062278,
+    "seeds": [
+      2020,
+      2021,
+      2022
+    ],
+    "selection": "Fixed tree counts; no contaminated OOF-based inner epoch selection",
+    "methods": [
+      {
+        "name": "old108_control",
+        "objective": "lambdarank",
+        "leaves": 31,
+        "iterations": 300,
+        "features": "old"
+      }
+    ]
+  },
+  "506": {
+    "feature_path": "report/round469/features.npz",
+    "record_ndcg20": 0.2734002244873693,
+    "submission_threshold": 0.2748272028062278,
+    "seeds": [
+      2020,
+      2021,
+      2022
+    ],
+    "methods": [
+      {
+        "name": "mean1_k16",
+        "neighbors": 16,
+        "layers": 1,
+        "epochs": 10,
+        "objective": "independent"
+      }
+    ],
+    "selection": "Fixed protocol; candidate graph uses only prefix co-observation cosine with support shrinkage10, stable item-ID neighbor ties; no outer labels or Public feedback. Custom graph-reranking experiment, not a paper reproduction."
+  },
+  "556": {
+    "feature_path": "report/round555/features.npz",
+    "seeds": [
+      2020,
+      2021,
+      2022
+    ],
+    "methods": [
+      {
+        "name": "imputed128_ep20",
+        "hidden": 128,
+        "epochs": 20,
+        "objective": "independent",
+        "features": "all"
+      }
+    ],
+    "selection": "Fixed budgets on expanded pool with approximated missing score features; original candidate features unchanged. Common87 control omits imputed features. No Public use."
+  },
+  "620": {
+    "seeds": [
+      2020,
+      2021,
+      2022
+    ],
+    "epochs": 12,
+    "memory_rows": 16384,
+    "batch": 256,
+    "methods": [
+      {
+        "name": "mlp_control",
+        "geometry": false,
+        "neighbors": 0
+      }
+    ],
+    "policy": "Adaptation of official TabR retrieval equations to fixed recommendation features. Numeric-only width128, linear encoder, one residual predictor block, BCE on fresh per-query positive2/negative14 subsets each epoch. Context balanced1:7 and fixed16384; all examples from same user excluded from retrieval in both training/inference, avoiding overlapping-window self-label retrieval. Exact deterministic replay and smoke retraining. Original full-catalog metric; no Public."
+  },
+  "669": {
+    "seeds": [
+      2020,
+      2021,
+      2022
+    ],
+    "methods": [
+      {
+        "name": "deepset_idcg",
+        "architecture": "deepset",
+        "width": 128,
+        "objective": "independent_idcg",
+        "epochs": 10
+      }
+    ],
+    "policy": "Joint held-user TabICL and TabPFN features plus unchanged120base; fourfixedqueryheads,3seeds10epochs. Mathattention only forstrictdeterminism. Learn fromhistoricalqueries only, noouterfit/Public;compare621 andrawmaximum632 separately."
+  }
+}
