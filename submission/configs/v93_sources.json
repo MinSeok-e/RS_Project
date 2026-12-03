@@ -1,0 +1,9 @@
+{
+  "submission/rs_project/confirmed_cf.py": "60455b514cf0f440ecaf081942eb098378e284cee54a25eeb8fd4a5588ba70b4",
+  "submission/rs_project/confirmed_trajectory.py": "bcdb9953712e26dd57b9b34f931b378fb7b0730730c3bd578159bac83ec22302",
+  "submission/rs_project/confirmed_bayes.py": "16c09e7fcba22b8c910495944c584d860551f2eed06068766469251b2e27bd04",
+  "submission/rs_project/confirmed_official_mlp.py": "e5471f292205d489ef6e53635ce0f78ddcd8d755ee98dab072d6aca907c5e1b1",
+  "submission/rs_project/confirmed_neural.py": "2075466912233793ed73ee8bddc464795e973bb3ff8e280bc560fb07f102a2eb",
+  "submission/rs_project/confirmed_context.py": "a308a11dfb72711fd4cc6877c9a1e40b6382bb37048142a387a535d08c515748",
+  "submission/rs_project/confirmed_median_refit.py": "fd406c15d59fd6e3ea8af243f29a53651b70ebb0dae5630e78519e8cb803e090"
+}

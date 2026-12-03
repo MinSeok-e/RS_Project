@@ -1,0 +1,15 @@
+{
+  "version":93,"keyword":"Hybrid_Median_RareBayes_TrajectoryMLP",
+  "selected_validation_ndcg20":0.2751373355896234,
+  "confirmation":"report/round992/results.json",
+  "confirmation_scope":"Four incremental stochastic heads changed; fixed621 base and features unchanged. Directional additional-seed check, not independent data or statistical significance.",
+  "automatic_anchor":88,"automatic_anchor_ndcg20":0.2728272028062278,"minimum_gain":0.002,
+  "parents":[90,91,92],"median":"median calibrated candidate scores, then map to fixed621 candidate score multiset",
+  "rare":"Reorder only fit-count1..5 candidate slots with class-specific Chow-Liu8-bin Bayes alpha100; preserve rare positions and nonrare scores",
+  "trajectory_alpha":0.1,"trajectory_normalization":"per-user candidate z-score then multiset mapping",
+  "mlp":{"name":"trajectory166_mlp","features":166,"kind":"mlp","lr":0.001,"weight_decay":0.001},
+  "epochs":2,"seeds":[2020,2021,2022],"lag_ratios":[0.6,0.8],
+  "full_fit_interactions":80621,"historical_queries":3660,
+  "authorization":"Standing automatic gate reached and directional additional-seed confirmation passed. Exactly one upload, fresh limits/history and all audits first. Three-upload request already exhausted. No Public tuning.",
+  "publication":"Only actually submitted code, fixed parameters and dependencies; no Push; README unchanged."
+}

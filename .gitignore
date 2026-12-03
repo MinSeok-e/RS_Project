@@ -424,3 +424,17 @@
 !/submission/licenses/TabICL_LICENSE.txt
 !/submission/licenses/TabPFN_model_LICENSE.txt
 !/submission/licenses/TabR_LICENSE.txt
+
+# v93: submitted confirmed median, rare Bayes and trajectory MLP
+!/submission/rs_project/confirmed_bayes.py
+!/submission/rs_project/confirmed_cf.py
+!/submission/rs_project/confirmed_context.py
+!/submission/rs_project/confirmed_median_refit.py
+!/submission/rs_project/confirmed_neural.py
+!/submission/rs_project/confirmed_official_mlp.py
+!/submission/rs_project/confirmed_trajectory.py
+!/submission/configs/v93.json
+!/submission/configs/v93_sources.json
+!/submission/scripts/prepare_v93.py
+!/submission/scripts/run_v93_component.sh
+!/submission/licenses/RTDL_MLP_LICENSE.txt
