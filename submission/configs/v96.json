@@ -1,0 +1,21 @@
+{
+  "version":96,
+  "keyword":"Hybrid_DCN_xDeepFM_Trajectory",
+  "selected_validation_ndcg20":0.2757207403655079,
+  "local_reference":"report/round1067/predictions.npz",
+  "local_sha256":"a947ea9702e8087751af0c5c85a4fb525ae0a66359c0511c82b634ba389d6e11",
+  "parent_version":93,
+  "seeds":[2020,2021,2022],
+  "heads":[
+    {"name":"dcn2","reference":"report/round1000/full/dcn_parallel166","epochs":2,"gpu":"NVIDIA TITAN RTX","alpha":0.1,"local_chain":"report/round1001/predictions.npz"},
+    {"name":"xdeepfm","reference":"report/round1027/full/xdeepfm166","epochs":2,"gpu":"NVIDIA GeForce RTX 3090","alpha":0.25,"local_chain":"report/round1036/predictions.npz"},
+    {"name":"dcn1","reference":"report/round1024/full/control166","epochs":1,"gpu":"NVIDIA GeForce RTX 3090","alpha":0.1,"local_chain":"report/round1067/predictions.npz"}
+  ],
+  "combination":"In this exact order, blend per-user candidate z scores and preserve the previous candidate-score multiset. Equal mean of three seeds within each head.",
+  "features":166,
+  "full_fit_interactions":80621,
+  "historical_queries":3660,
+  "authorization":"Explicit one-submission request; additional-seed confirmation failed and is not claimed. Automatic exploration remains stopped.",
+  "confirmation_passed":false,
+  "public_used_for_tuning":false
+}

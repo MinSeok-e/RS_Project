@@ -444,3 +444,10 @@
 !/submission/configs/v94.json
 !/submission/configs/v95.json
 !/submission/scripts/run_v94_v95.sh
+
+# v96: submitted fixed DCN / xDeepFM trajectory ensemble
+!/submission/rs_project/best_cross_models.py
+!/submission/rs_project/best_cross_refit.py
+!/submission/configs/v96.json
+!/submission/scripts/run_v96.sh
+!/submission/rs_project/best_cross_resume.py
