@@ -1,0 +1,33 @@
+{
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "epochs": 30,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "local_rating4": 0.22295043654698352,
+  "keyword": "QueryRanker_Liked4_IDCG_RDrop_Bag3",
+  "prepared": "report/submit_rating4_idcg_rdrop_20261206/prepared_full.pt",
+  "validation_root": "report/rating4_continue_20261206/full/idcg_rdrop",
+  "standalone": true,
+  "combination": "float64 mean of three raw score matrices, converted to float32",
+  "refit_policy": "All80621provided training interactions,3660historicalqueries including formerholdout; full-target rating>=4 IDCG; fixed30epochs; no public or test labels for training.",
+  "version": 100,
+  "prepared_sha256": "6d6d78a1465d5aa5161580adc97f4f82e409b1a87d31131a2c0111af685519a6",
+  "validation_checkpoints": [
+    {
+      "path": "report/rating4_continue_20261206/full/idcg_rdrop/seed2020.pt",
+      "sha256": "c0307af6d39ccf5e1cfd715af54b1e80c38a4aebc11872e34187a7f05ca23744"
+    },
+    {
+      "path": "report/rating4_continue_20261206/full/idcg_rdrop/seed2021.pt",
+      "sha256": "d45774f1a193b9a6d78088e6907e2fe801d46e568236998d8f7834dd4a0bf94f"
+    },
+    {
+      "path": "report/rating4_continue_20261206/full/idcg_rdrop/seed2022.pt",
+      "sha256": "db4c1551ee04d18a9ae6e4effcbd6fb754e8ae589f20b302b5b8a3d667793c21"
+    }
+  ]
+}

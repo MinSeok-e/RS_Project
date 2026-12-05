@@ -458,3 +458,8 @@
 !/submission/configs/v97.json
 !/submission/configs/v98.json
 !/submission/configs/v99.json
+
+# v100: submitted high-rating IDCG + R-Drop three-seed Query Ranker
+!/submission/rs_project/rating4_idcg_bag.py
+!/submission/scripts/run_rating4_idcg_bag.sh
+!/submission/configs/v100.json
