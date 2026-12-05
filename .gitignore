@@ -469,3 +469,12 @@
 !/submission/scripts/run_rating4_zero12.sh
 !/submission/scripts/kaggle_history.py
 !/submission/configs/v101.json
+
+# v102: submitted three-seed RankFormer and required token pagination
+!/submission/rs_project/rankformer_refit.py
+!/submission/rs_project/rankformer_author_model.py
+!/submission/rs_project/rankformer_author_loss.py
+!/submission/scripts/run_rankformer.sh
+!/submission/licenses/RankFormer_LICENSE.txt
+!/submission/configs/rankformer_rating4_bag.json
+!/submission/scripts/kaggle_token_history.py

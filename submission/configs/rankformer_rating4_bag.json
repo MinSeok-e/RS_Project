@@ -1,0 +1,56 @@
+{
+  "version": 102,
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "architecture": {
+    "tf_dim_feedforward": 512,
+    "tf_nhead": 1,
+    "tf_num_layers": 3,
+    "head_hidden_layers": [
+      128
+    ],
+    "dropout": 0.25
+  },
+  "optimizer": {
+    "lr": 0.001,
+    "weight_decay": 0.1,
+    "batch_queries": 8
+  },
+  "epochs": 16,
+  "strength": 0.1,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "local_rating4": 0.21067892373788347,
+  "keyword": "RankFormer_Liked4_Bag3",
+  "prepared": "report/submit_rankformer_20261206/prepared_full.pt",
+  "validation_root": "report/rating4_prior_models_20261206/rankformer/full",
+  "author_repo": "https://github.com/maartenbuyl/rankformer",
+  "author_revision": "f2722352575079ec37b18e9a1f2fac170cda585e",
+  "combination": "mean three raw-score matrices in float64, cast float32",
+  "standalone": true,
+  "source_sha256": {
+    "submission/rs_project/rankformer_refit.py": "6d278f1bd838912334aa32886cc13ab93269e5a668e11ebcd5f029f6c93429f9",
+    "submission/rs_project/rankformer_author_model.py": "64ce028299fc3b4b01b629cd8214caef695e5356f1b3c2b54588a2f5470b5a47",
+    "submission/rs_project/rankformer_author_loss.py": "d5b3a2b909ca2bdf1cb7d38055b0f47623fad53943525a11f4a88ab62a63bdb0",
+    "submission/scripts/run_rankformer.sh": "4db2364b9ab762b9bc49af4387f888d2482b5af7a527c4decb05377d156d89c9",
+    "submission/licenses/RankFormer_LICENSE.txt": "0e51913eb34eb49e9f65bb6a3f0657f3ac9c4654bf585802c8df3a98dd67d549"
+  },
+  "prepared_sha256": "c5408cf76965d6f330ca99e706657317bb03971cb3e015727e4f8e406652aa1f",
+  "validation_checkpoints": [
+    {
+      "path": "report/rating4_prior_models_20261206/rankformer/full/seed2020.pt",
+      "sha256": "06120b7cdb9347ccfbea49f617d49dbf9217c88df3e529cfde4831e531dfa8cc"
+    },
+    {
+      "path": "report/rating4_prior_models_20261206/rankformer/full/seed2021.pt",
+      "sha256": "4db65b90414a601086d8d6054abbd68602e218c5b0c6ea182a26b57c67d8fc49"
+    },
+    {
+      "path": "report/rating4_prior_models_20261206/rankformer/full/seed2022.pt",
+      "sha256": "47b2c76358cf29db6649e5f643ca9a4fa09e9621fbb6e3890516e7f26cadc955"
+    }
+  ]
+}
