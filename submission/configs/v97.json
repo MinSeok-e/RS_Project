@@ -1,0 +1,16 @@
+{
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "mode": "liked4",
+  "seed": 2020,
+  "epochs": 30,
+  "local_rating4": 0.22007846387397714,
+  "validation_checkpoint": "results/explore5h_rating_targets_87827/trial_7.pt",
+  "validation_checkpoint_sha256": "02cc77cb8d3017a53b1c61264839badccb2fd0f196630601d0d1a5fc8ee73d9e",
+  "prepared_sha256": "fac87ad9b21dc9697061c125d1750c97415a5d6be6d5b6d6805f8fa140e0200e",
+  "standalone": true,
+  "version": 97,
+  "keyword": "QueryRanker_Liked4_Ep30_s2020",
+  "prepared": "report/rating4_top3_submission_20261205/prepared_full.pt",
+  "refit_policy": "Fixed standalone recipe. Include the former outer block as the sixth historical training query; full-history candidate features; no test labels or score blend."
+}

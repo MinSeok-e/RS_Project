@@ -1,0 +1,20 @@
+{
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "mode": "power4",
+  "seed": 2023,
+  "epochs": 50,
+  "local_rating4": 0.21949502718826694,
+  "validation_checkpoint": "results/explore5h_rating_power_confirm_87900/2023/trial_0.pt",
+  "validation_checkpoint_sha256": "1ef34fdc86c7fd2dde512abe1a11fc7d5f69f34c22672769d11db45bae610584",
+  "prepared_sha256": "fac87ad9b21dc9697061c125d1750c97415a5d6be6d5b6d6805f8fa140e0200e",
+  "standalone": true,
+  "reuse_checkpoint": "results/v24_rating_full/seed2023.pt",
+  "reuse_checkpoint_sha256": "d3775f9fcce2f1f3d7c532feef648854667380f6c39a20426a34681f67d2c737",
+  "reuse_scores": "results/v24_rating_full/seed2023.npy",
+  "reuse_scores_sha256": "de2fb3525e3d83abcff27bb7e02457d93963346a6d7888294f91d4cbd6daa290",
+  "version": 99,
+  "keyword": "QueryRanker_Rating4_Ep50_s2023",
+  "prepared": "report/rating4_top3_submission_20261205/prepared_full.pt",
+  "refit_policy": "Fixed standalone recipe. Include the former outer block as the sixth historical training query; full-history candidate features; no test labels or score blend."
+}

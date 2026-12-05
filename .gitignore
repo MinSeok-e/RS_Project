@@ -451,3 +451,10 @@
 !/submission/configs/v96.json
 !/submission/scripts/run_v96.sh
 !/submission/rs_project/best_cross_resume.py
+
+# v97-v99: submitted standalone high-rating Query Rankers
+!/submission/rs_project/rating4_standalone.py
+!/submission/scripts/run_rating4_standalone.sh
+!/submission/configs/v97.json
+!/submission/configs/v98.json
+!/submission/configs/v99.json
