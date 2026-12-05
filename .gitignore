@@ -463,3 +463,9 @@
 !/submission/rs_project/rating4_idcg_bag.py
 !/submission/scripts/run_rating4_idcg_bag.sh
 !/submission/configs/v100.json
+
+# v101: submitted constant-zero input Query Ranker and token paging
+!/submission/rs_project/rating4_zero12.py
+!/submission/scripts/run_rating4_zero12.sh
+!/submission/scripts/kaggle_history.py
+!/submission/configs/v101.json
