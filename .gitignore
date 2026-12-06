@@ -486,3 +486,8 @@
 !/submission/licenses/TabM_LICENSE.txt
 !/submission/licenses/RTDL_Num_Embeddings_LICENSE.txt
 !/submission/configs/tabm_latent_rating4_bag.json
+
+# v104: submitted IDCG R-Drop Query Ranker with balanced BCE
+!/submission/rs_project/rating4_bce.py
+!/submission/scripts/run_rating4_bce.sh
+!/submission/configs/v104.json

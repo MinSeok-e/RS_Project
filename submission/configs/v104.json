@@ -1,0 +1,26 @@
+{
+  "version": 104,
+  "seed": 2020,
+  "epochs": 30,
+  "bce_coefficient": 0.25,
+  "local_rating4": 0.22528104680638344,
+  "keyword": "QueryRanker_Liked4_IDCG_RDrop_BCE025_S2020",
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "prepared": "report/submit_rating4_idcg_rdrop_20261206/prepared_full.pt",
+  "prepared_sha256": "6d6d78a1465d5aa5161580adc97f4f82e409b1a87d31131a2c0111af685519a6",
+  "validation_checkpoint": "report/rating4_objectives_20261206/full/balanced_bce_rdrop/seed2020.pt",
+  "validation_checkpoint_sha256": "a5d7d76dc1d3196390c0cec278ffac421084c48688520a8d1eabe6f89d24c0af",
+  "standalone": true,
+  "architecture": {
+    "hidden": 128,
+    "members": 8,
+    "embedding": "raw",
+    "context": true,
+    "dropout": 0.1
+  },
+  "feature_policy": "Original138 CF/linear features; no new or constant input dimensions.",
+  "refit_policy": "All80621provided interactions,3660historicalqueries,30epochs,seed2020. IDCG-RDrop plus.25balancedBCE. No Public-based parameter selection.",
+  "explicit_single_submission_override": true,
+  "extra_seed_confirmation": false
+}
