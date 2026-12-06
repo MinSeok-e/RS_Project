@@ -478,3 +478,11 @@
 !/submission/licenses/RankFormer_LICENSE.txt
 !/submission/configs/rankformer_rating4_bag.json
 !/submission/scripts/kaggle_token_history.py
+
+# Submitted TabM latent-context fixed three-seed model
+!/submission/rs_project/tabm_latent_refit.py
+!/submission/rs_project/tabm_author.py
+!/submission/rs_project/tabm_rtdl_num_embeddings.py
+!/submission/licenses/TabM_LICENSE.txt
+!/submission/licenses/RTDL_Num_Embeddings_LICENSE.txt
+!/submission/configs/tabm_latent_rating4_bag.json

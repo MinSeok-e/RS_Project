@@ -1,0 +1,40 @@
+{
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "epochs": 30,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "local_rating4": 0.22064093466350226,
+  "keyword": "TabM_LatentContext_Liked4_Bag3",
+  "prepared": "report/submit_rating4_idcg_rdrop_20261206/prepared_full.pt",
+  "validation_root": "report/rating4_prior_develop_20261206/latent/full/latent128_idcg",
+  "standalone": true,
+  "combination": "float64 mean of three raw score matrices, converted to float32",
+  "refit_policy": "All80621provided training interactions,3660historicalqueries including formerholdout; full-target rating>=4 IDCG; fixed30epochs; no public or test labels for training.",
+  "prepared_sha256": "6d6d78a1465d5aa5161580adc97f4f82e409b1a87d31131a2c0111af685519a6",
+  "spec": {
+    "name": "latent128_idcg",
+    "family": "tabm_latent",
+    "preprocess": "standard",
+    "hidden": 128,
+    "members": 8,
+    "objective": "idcg",
+    "batch": 16,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 30,
+    "aux": 0
+  },
+  "version": 103,
+  "source_sha256": {
+    "submission/rs_project/tabm_latent_refit.py": "a3376a015f8d74e49fc40befe0067185aa2a4114a40f0b7e2f5cca6d517012cd",
+    "submission/rs_project/tabm_author.py": "aff71143864506bf5d3be1f330a6a53a4810e5ec04eb3472dec01a898600a9ee",
+    "submission/rs_project/tabm_rtdl_num_embeddings.py": "48dfc019d447e0cd225deb8b8145b3efa8b42cde9aa314772d6e234753e1cee1",
+    "submission/licenses/TabM_LICENSE.txt": "24330ebf083bc17c1db833b0109ef6ffc9019449330e9e4ec9797c061185c7a6",
+    "submission/licenses/RTDL_Num_Embeddings_LICENSE.txt": "35381b68041ebc3408e1b76ab24ce5eed1f7ea93afd62d109ffdabf1b0daa324"
+  }
+}
