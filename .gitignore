@@ -496,3 +496,7 @@
 !/submission/rs_project/rating4_swa.py
 !/submission/scripts/run_rating4_swa.sh
 !/submission/configs/v105.json
+
+# Submitted TabM BCE-linear hybrid fixed three-seed model
+!/submission/rs_project/tabm_linear_hybrid.py
+!/submission/configs/tabm_linear_rating4_bag.json
