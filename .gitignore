@@ -491,3 +491,8 @@
 !/submission/rs_project/rating4_bce.py
 !/submission/scripts/run_rating4_bce.sh
 !/submission/configs/v104.json
+
+# v105: submitted BCE SWA three-seed Query Ranker
+!/submission/rs_project/rating4_swa.py
+!/submission/scripts/run_rating4_swa.sh
+!/submission/configs/v105.json

@@ -1,0 +1,44 @@
+{
+  "version": 105,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "epochs": 30,
+  "swa_start": 21,
+  "bce_coefficient": 0.25,
+  "local_rating4": 0.22600868990078565,
+  "keyword": "QueryRanker_Liked4_BCE_SWA_Bag3",
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "prepared": "report/submit_rating4_idcg_rdrop_20261206/prepared_full.pt",
+  "prepared_sha256": "6d6d78a1465d5aa5161580adc97f4f82e409b1a87d31131a2c0111af685519a6",
+  "validation_checkpoints": [
+    {
+      "path": "report/rating4_next_20261206/full/bce_swa/seed2020.pt",
+      "sha256": "d6ae87ff11e081924206052d4049880435ae5bca590637530d3314d1dad0ba76",
+      "seed": 2020
+    },
+    {
+      "path": "report/rating4_next_20261206/full/bce_swa/seed2021.pt",
+      "sha256": "8b9a12f6b8782fee65d7961ca7bdb712fc0ae0c1d1f1efdb213a1a399e306ec0",
+      "seed": 2021
+    },
+    {
+      "path": "report/rating4_next_20261206/full/bce_swa/seed2022.pt",
+      "sha256": "cfc8d6a3b3c4f891e434cfd4a6ecb9ad5ed6d516cec534c7b630c59f63d5ebdd",
+      "seed": 2022
+    }
+  ],
+  "standalone": true,
+  "architecture": {
+    "hidden": 128,
+    "members": 8,
+    "embedding": "raw",
+    "context": true,
+    "dropout": 0.1
+  },
+  "refit_policy": "All80621provided interactions;3660queries;30epochs;meanweights21-30 then fixed3seed meanrawscores. No Public-based selection.",
+  "extra_seed_confirmation": true
+}
