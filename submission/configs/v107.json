@@ -1,0 +1,64 @@
+{
+  "version": 107,
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "epochs": 12,
+  "swa_start": 7,
+  "bce_coefficient": 0.25,
+  "local_rating4": 0.22592203478441655,
+  "keyword": "QueryRanker_JointLinear_Liked4_SWA_Bag3",
+  "historical_features": "results/explore5h_linear_features_87678/features",
+  "full_feature_directory": "results/v24_linear_full",
+  "prepared": "report/submit_rating4_idcg_rdrop_20261206/prepared_full.pt",
+  "prepared_sha256": "6d6d78a1465d5aa5161580adc97f4f82e409b1a87d31131a2c0111af685519a6",
+  "validation_checkpoints": [
+    {
+      "path": "report/rating4_linear23_20261207/full/joint_linear_finetune_slow/seed2020.pt",
+      "sha256": "35663afecc472cb6d471a42d6683eb693e4988aa6655ac084b3a87ab0bec754f",
+      "seed": 2020
+    },
+    {
+      "path": "report/rating4_linear23_20261207/full/joint_linear_finetune_slow/seed2021.pt",
+      "sha256": "64b309150fb70356b951c55ec72396d4a5f6bc883419415d8ec20be388374e7a",
+      "seed": 2021
+    },
+    {
+      "path": "report/rating4_linear23_20261207/full/joint_linear_finetune_slow/seed2022.pt",
+      "sha256": "679ea471ee246e84c37080eccd3e6bcf8210a113aff9258f1bbac54c01b18c3c",
+      "seed": 2022
+    }
+  ],
+  "standalone": true,
+  "architecture": {
+    "hidden": 128,
+    "members": 8,
+    "embedding": "raw",
+    "context": true,
+    "dropout": 0.1
+  },
+  "refit_policy": "Reuse audited full-data BCE-SWA30ep base checkpoints, jointly train neural and linear skip12ep, SWA7-12, then equal three seed raw-score mean; no Public selection.",
+  "extra_seed_confirmation": false,
+  "full_base_checkpoints": [
+    {
+      "seed": 2020,
+      "path": "results/rating4_swa_bag_20261206/seed2020/model.pt",
+      "sha256": "ac1e3749b30967804b709b4342db136374126532ca741f17d834cc699bf2f843"
+    },
+    {
+      "seed": 2021,
+      "path": "results/rating4_swa_bag_20261206/seed2021/model.pt",
+      "sha256": "5147c5af90096498305a6df0a10ee6b854c7dbc1e07d73e5bf74198ccba5f487"
+    },
+    {
+      "seed": 2022,
+      "path": "results/rating4_swa_bag_20261206/seed2022/model.pt",
+      "sha256": "4aa140c89cf6442c93c77884784041ce341d6a14e8dee1f9cd82bafb8d6cf0d4"
+    }
+  ],
+  "neural_lr": 0.0001,
+  "linear_lr": 0.0001,
+  "linear_ridge": 0.01
+}
